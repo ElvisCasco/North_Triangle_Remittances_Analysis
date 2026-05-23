@@ -1,0 +1,5 @@
+model,ablation,auc,ap,base_rate,n,n_features
+Naive (persistence),-,0.705,0.262,0.049,288,0
+Random Forest,H (history only),0.669,0.3,0.049,288,10
+Random Forest,H + Labor + Policy,0.65,0.26,0.049,288,16
+Random Forest,H + Labor + Policy + Migration (full),0.714,0.237,0.049,288,21

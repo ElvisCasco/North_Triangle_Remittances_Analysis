@@ -1,0 +1,1153 @@
+isocode,period,model,probability,incidence_y
+GTM,2020-02,Naive (persistence),0.0,1.0
+GTM,2020-03,Naive (persistence),1.0,1.0
+GTM,2020-04,Naive (persistence),1.0,1.0
+GTM,2020-05,Naive (persistence),1.0,0.0
+GTM,2020-06,Naive (persistence),0.0,0.0
+GTM,2020-07,Naive (persistence),0.0,0.0
+GTM,2020-08,Naive (persistence),0.0,0.0
+GTM,2020-09,Naive (persistence),0.0,0.0
+GTM,2020-10,Naive (persistence),0.0,0.0
+GTM,2020-11,Naive (persistence),0.0,0.0
+GTM,2020-12,Naive (persistence),0.0,0.0
+GTM,2021-01,Naive (persistence),0.0,0.0
+GTM,2021-02,Naive (persistence),0.0,0.0
+GTM,2021-03,Naive (persistence),0.0,0.0
+GTM,2021-04,Naive (persistence),0.0,0.0
+GTM,2021-05,Naive (persistence),0.0,0.0
+GTM,2021-06,Naive (persistence),0.0,0.0
+GTM,2021-07,Naive (persistence),0.0,0.0
+GTM,2021-08,Naive (persistence),0.0,0.0
+GTM,2021-09,Naive (persistence),0.0,0.0
+GTM,2021-10,Naive (persistence),0.0,0.0
+GTM,2021-11,Naive (persistence),0.0,0.0
+GTM,2021-12,Naive (persistence),0.0,0.0
+GTM,2022-01,Naive (persistence),0.0,0.0
+GTM,2022-02,Naive (persistence),0.0,0.0
+GTM,2022-03,Naive (persistence),0.0,0.0
+GTM,2022-04,Naive (persistence),0.0,0.0
+GTM,2022-05,Naive (persistence),0.0,0.0
+GTM,2022-06,Naive (persistence),0.0,0.0
+GTM,2022-07,Naive (persistence),0.0,0.0
+GTM,2022-08,Naive (persistence),0.0,0.0
+GTM,2022-09,Naive (persistence),0.0,0.0
+GTM,2022-10,Naive (persistence),0.0,0.0
+GTM,2022-11,Naive (persistence),0.0,0.0
+GTM,2022-12,Naive (persistence),0.0,0.0
+GTM,2023-01,Naive (persistence),0.0,0.0
+GTM,2023-02,Naive (persistence),0.0,0.0
+GTM,2023-03,Naive (persistence),0.0,0.0
+GTM,2023-04,Naive (persistence),0.0,0.0
+GTM,2023-05,Naive (persistence),0.0,0.0
+GTM,2023-06,Naive (persistence),0.0,0.0
+GTM,2023-07,Naive (persistence),0.0,0.0
+GTM,2023-08,Naive (persistence),0.0,0.0
+GTM,2023-09,Naive (persistence),0.0,0.0
+GTM,2023-10,Naive (persistence),0.0,0.0
+GTM,2023-11,Naive (persistence),0.0,0.0
+GTM,2023-12,Naive (persistence),0.0,0.0
+GTM,2024-01,Naive (persistence),0.0,0.0
+GTM,2024-02,Naive (persistence),0.0,0.0
+GTM,2024-03,Naive (persistence),0.0,1.0
+GTM,2024-04,Naive (persistence),0.0,1.0
+GTM,2024-05,Naive (persistence),0.0,1.0
+GTM,2024-06,Naive (persistence),1.0,0.0
+GTM,2024-07,Naive (persistence),0.0,0.0
+GTM,2024-08,Naive (persistence),0.0,0.0
+GTM,2024-09,Naive (persistence),0.0,0.0
+GTM,2024-10,Naive (persistence),0.0,0.0
+GTM,2024-11,Naive (persistence),0.0,0.0
+GTM,2024-12,Naive (persistence),0.0,0.0
+GTM,2025-01,Naive (persistence),0.0,0.0
+GTM,2025-02,Naive (persistence),0.0,0.0
+GTM,2025-03,Naive (persistence),0.0,0.0
+GTM,2025-04,Naive (persistence),0.0,0.0
+GTM,2025-05,Naive (persistence),0.0,0.0
+GTM,2025-06,Naive (persistence),0.0,0.0
+GTM,2025-07,Naive (persistence),0.0,0.0
+GTM,2025-08,Naive (persistence),0.0,0.0
+GTM,2025-09,Naive (persistence),0.0,0.0
+GTM,2025-10,Naive (persistence),0.0,0.0
+GTM,2025-11,Naive (persistence),0.0,0.0
+GTM,2025-12,Naive (persistence),0.0,0.0
+GTM,2026-01,Naive (persistence),0.0,0.0
+HND,2020-02,Naive (persistence),0.0,1.0
+HND,2020-03,Naive (persistence),1.0,1.0
+HND,2020-04,Naive (persistence),1.0,1.0
+HND,2020-05,Naive (persistence),1.0,0.0
+HND,2020-06,Naive (persistence),0.0,0.0
+HND,2020-07,Naive (persistence),0.0,0.0
+HND,2020-08,Naive (persistence),0.0,0.0
+HND,2020-09,Naive (persistence),0.0,0.0
+HND,2020-10,Naive (persistence),0.0,0.0
+HND,2020-11,Naive (persistence),0.0,0.0
+HND,2020-12,Naive (persistence),0.0,0.0
+HND,2021-01,Naive (persistence),0.0,0.0
+HND,2021-02,Naive (persistence),0.0,0.0
+HND,2021-03,Naive (persistence),0.0,0.0
+HND,2021-04,Naive (persistence),0.0,0.0
+HND,2021-05,Naive (persistence),0.0,0.0
+HND,2021-06,Naive (persistence),0.0,0.0
+HND,2021-07,Naive (persistence),0.0,0.0
+HND,2021-08,Naive (persistence),0.0,0.0
+HND,2021-09,Naive (persistence),0.0,0.0
+HND,2021-10,Naive (persistence),0.0,0.0
+HND,2021-11,Naive (persistence),0.0,0.0
+HND,2021-12,Naive (persistence),0.0,0.0
+HND,2022-01,Naive (persistence),0.0,0.0
+HND,2022-02,Naive (persistence),0.0,0.0
+HND,2022-03,Naive (persistence),0.0,0.0
+HND,2022-04,Naive (persistence),0.0,0.0
+HND,2022-05,Naive (persistence),0.0,0.0
+HND,2022-06,Naive (persistence),0.0,0.0
+HND,2022-07,Naive (persistence),0.0,0.0
+HND,2022-08,Naive (persistence),0.0,0.0
+HND,2022-09,Naive (persistence),0.0,0.0
+HND,2022-10,Naive (persistence),0.0,0.0
+HND,2022-11,Naive (persistence),0.0,0.0
+HND,2022-12,Naive (persistence),0.0,0.0
+HND,2023-01,Naive (persistence),0.0,0.0
+HND,2023-02,Naive (persistence),0.0,0.0
+HND,2023-03,Naive (persistence),0.0,0.0
+HND,2023-04,Naive (persistence),0.0,0.0
+HND,2023-05,Naive (persistence),0.0,0.0
+HND,2023-06,Naive (persistence),0.0,0.0
+HND,2023-07,Naive (persistence),0.0,0.0
+HND,2023-08,Naive (persistence),0.0,0.0
+HND,2023-09,Naive (persistence),0.0,0.0
+HND,2023-10,Naive (persistence),0.0,0.0
+HND,2023-11,Naive (persistence),0.0,0.0
+HND,2023-12,Naive (persistence),0.0,0.0
+HND,2024-01,Naive (persistence),0.0,0.0
+HND,2024-02,Naive (persistence),0.0,0.0
+HND,2024-03,Naive (persistence),0.0,0.0
+HND,2024-04,Naive (persistence),0.0,0.0
+HND,2024-05,Naive (persistence),0.0,0.0
+HND,2024-06,Naive (persistence),0.0,0.0
+HND,2024-07,Naive (persistence),0.0,0.0
+HND,2024-08,Naive (persistence),0.0,0.0
+HND,2024-09,Naive (persistence),0.0,0.0
+HND,2024-10,Naive (persistence),0.0,0.0
+HND,2024-11,Naive (persistence),0.0,0.0
+HND,2024-12,Naive (persistence),0.0,0.0
+HND,2025-01,Naive (persistence),0.0,0.0
+HND,2025-02,Naive (persistence),0.0,0.0
+HND,2025-03,Naive (persistence),0.0,0.0
+HND,2025-04,Naive (persistence),0.0,0.0
+HND,2025-05,Naive (persistence),0.0,0.0
+HND,2025-06,Naive (persistence),0.0,0.0
+HND,2025-07,Naive (persistence),0.0,0.0
+HND,2025-08,Naive (persistence),0.0,0.0
+HND,2025-09,Naive (persistence),0.0,0.0
+HND,2025-10,Naive (persistence),0.0,0.0
+HND,2025-11,Naive (persistence),0.0,0.0
+HND,2025-12,Naive (persistence),0.0,0.0
+HND,2026-01,Naive (persistence),0.0,0.0
+NIC,2020-02,Naive (persistence),0.0,1.0
+NIC,2020-03,Naive (persistence),0.0,1.0
+NIC,2020-04,Naive (persistence),1.0,0.0
+NIC,2020-05,Naive (persistence),0.0,0.0
+NIC,2020-06,Naive (persistence),0.0,0.0
+NIC,2020-07,Naive (persistence),0.0,0.0
+NIC,2020-08,Naive (persistence),0.0,0.0
+NIC,2020-09,Naive (persistence),0.0,0.0
+NIC,2020-10,Naive (persistence),0.0,0.0
+NIC,2020-11,Naive (persistence),0.0,0.0
+NIC,2020-12,Naive (persistence),0.0,0.0
+NIC,2021-01,Naive (persistence),0.0,0.0
+NIC,2021-02,Naive (persistence),0.0,0.0
+NIC,2021-03,Naive (persistence),0.0,0.0
+NIC,2021-04,Naive (persistence),0.0,0.0
+NIC,2021-05,Naive (persistence),0.0,0.0
+NIC,2021-06,Naive (persistence),0.0,0.0
+NIC,2021-07,Naive (persistence),0.0,0.0
+NIC,2021-08,Naive (persistence),0.0,0.0
+NIC,2021-09,Naive (persistence),0.0,0.0
+NIC,2021-10,Naive (persistence),0.0,0.0
+NIC,2021-11,Naive (persistence),0.0,0.0
+NIC,2021-12,Naive (persistence),0.0,0.0
+NIC,2022-01,Naive (persistence),0.0,0.0
+NIC,2022-02,Naive (persistence),0.0,0.0
+NIC,2022-03,Naive (persistence),0.0,0.0
+NIC,2022-04,Naive (persistence),0.0,0.0
+NIC,2022-05,Naive (persistence),0.0,0.0
+NIC,2022-06,Naive (persistence),0.0,0.0
+NIC,2022-07,Naive (persistence),0.0,0.0
+NIC,2022-08,Naive (persistence),0.0,0.0
+NIC,2022-09,Naive (persistence),0.0,0.0
+NIC,2022-10,Naive (persistence),0.0,0.0
+NIC,2022-11,Naive (persistence),0.0,0.0
+NIC,2022-12,Naive (persistence),0.0,0.0
+NIC,2023-01,Naive (persistence),0.0,0.0
+NIC,2023-02,Naive (persistence),0.0,0.0
+NIC,2023-03,Naive (persistence),0.0,0.0
+NIC,2023-04,Naive (persistence),0.0,0.0
+NIC,2023-05,Naive (persistence),0.0,0.0
+NIC,2023-06,Naive (persistence),0.0,0.0
+NIC,2023-07,Naive (persistence),0.0,0.0
+NIC,2023-08,Naive (persistence),0.0,0.0
+NIC,2023-09,Naive (persistence),0.0,0.0
+NIC,2023-10,Naive (persistence),0.0,0.0
+NIC,2023-11,Naive (persistence),0.0,0.0
+NIC,2023-12,Naive (persistence),0.0,0.0
+NIC,2024-01,Naive (persistence),0.0,0.0
+NIC,2024-02,Naive (persistence),0.0,0.0
+NIC,2024-03,Naive (persistence),0.0,0.0
+NIC,2024-04,Naive (persistence),0.0,0.0
+NIC,2024-05,Naive (persistence),0.0,0.0
+NIC,2024-06,Naive (persistence),0.0,0.0
+NIC,2024-07,Naive (persistence),0.0,0.0
+NIC,2024-08,Naive (persistence),0.0,0.0
+NIC,2024-09,Naive (persistence),0.0,0.0
+NIC,2024-10,Naive (persistence),0.0,0.0
+NIC,2024-11,Naive (persistence),0.0,0.0
+NIC,2024-12,Naive (persistence),0.0,0.0
+NIC,2025-01,Naive (persistence),0.0,0.0
+NIC,2025-02,Naive (persistence),0.0,0.0
+NIC,2025-03,Naive (persistence),0.0,0.0
+NIC,2025-04,Naive (persistence),0.0,0.0
+NIC,2025-05,Naive (persistence),0.0,0.0
+NIC,2025-06,Naive (persistence),0.0,0.0
+NIC,2025-07,Naive (persistence),0.0,0.0
+NIC,2025-08,Naive (persistence),0.0,0.0
+NIC,2025-09,Naive (persistence),0.0,0.0
+NIC,2025-10,Naive (persistence),0.0,0.0
+NIC,2025-11,Naive (persistence),0.0,0.0
+NIC,2025-12,Naive (persistence),0.0,0.0
+NIC,2026-01,Naive (persistence),0.0,0.0
+SLV,2020-02,Naive (persistence),0.0,1.0
+SLV,2020-03,Naive (persistence),1.0,1.0
+SLV,2020-04,Naive (persistence),1.0,1.0
+SLV,2020-05,Naive (persistence),1.0,0.0
+SLV,2020-06,Naive (persistence),0.0,0.0
+SLV,2020-07,Naive (persistence),0.0,0.0
+SLV,2020-08,Naive (persistence),0.0,0.0
+SLV,2020-09,Naive (persistence),0.0,0.0
+SLV,2020-10,Naive (persistence),0.0,0.0
+SLV,2020-11,Naive (persistence),0.0,0.0
+SLV,2020-12,Naive (persistence),0.0,0.0
+SLV,2021-01,Naive (persistence),0.0,0.0
+SLV,2021-02,Naive (persistence),0.0,0.0
+SLV,2021-03,Naive (persistence),0.0,0.0
+SLV,2021-04,Naive (persistence),0.0,0.0
+SLV,2021-05,Naive (persistence),0.0,0.0
+SLV,2021-06,Naive (persistence),0.0,0.0
+SLV,2021-07,Naive (persistence),0.0,0.0
+SLV,2021-08,Naive (persistence),0.0,0.0
+SLV,2021-09,Naive (persistence),0.0,0.0
+SLV,2021-10,Naive (persistence),0.0,0.0
+SLV,2021-11,Naive (persistence),0.0,0.0
+SLV,2021-12,Naive (persistence),0.0,0.0
+SLV,2022-01,Naive (persistence),0.0,0.0
+SLV,2022-02,Naive (persistence),0.0,0.0
+SLV,2022-03,Naive (persistence),0.0,0.0
+SLV,2022-04,Naive (persistence),0.0,0.0
+SLV,2022-05,Naive (persistence),0.0,0.0
+SLV,2022-06,Naive (persistence),0.0,0.0
+SLV,2022-07,Naive (persistence),0.0,0.0
+SLV,2022-08,Naive (persistence),0.0,0.0
+SLV,2022-09,Naive (persistence),0.0,0.0
+SLV,2022-10,Naive (persistence),0.0,0.0
+SLV,2022-11,Naive (persistence),0.0,0.0
+SLV,2022-12,Naive (persistence),0.0,0.0
+SLV,2023-01,Naive (persistence),0.0,0.0
+SLV,2023-02,Naive (persistence),0.0,0.0
+SLV,2023-03,Naive (persistence),0.0,0.0
+SLV,2023-04,Naive (persistence),0.0,0.0
+SLV,2023-05,Naive (persistence),0.0,0.0
+SLV,2023-06,Naive (persistence),0.0,0.0
+SLV,2023-07,Naive (persistence),0.0,0.0
+SLV,2023-08,Naive (persistence),0.0,0.0
+SLV,2023-09,Naive (persistence),0.0,0.0
+SLV,2023-10,Naive (persistence),0.0,0.0
+SLV,2023-11,Naive (persistence),0.0,0.0
+SLV,2023-12,Naive (persistence),0.0,0.0
+SLV,2024-01,Naive (persistence),0.0,0.0
+SLV,2024-02,Naive (persistence),0.0,0.0
+SLV,2024-03,Naive (persistence),0.0,0.0
+SLV,2024-04,Naive (persistence),0.0,0.0
+SLV,2024-05,Naive (persistence),0.0,0.0
+SLV,2024-06,Naive (persistence),0.0,0.0
+SLV,2024-07,Naive (persistence),0.0,0.0
+SLV,2024-08,Naive (persistence),0.0,0.0
+SLV,2024-09,Naive (persistence),0.0,0.0
+SLV,2024-10,Naive (persistence),0.0,0.0
+SLV,2024-11,Naive (persistence),0.0,0.0
+SLV,2024-12,Naive (persistence),0.0,0.0
+SLV,2025-01,Naive (persistence),0.0,0.0
+SLV,2025-02,Naive (persistence),0.0,0.0
+SLV,2025-03,Naive (persistence),0.0,0.0
+SLV,2025-04,Naive (persistence),0.0,0.0
+SLV,2025-05,Naive (persistence),0.0,0.0
+SLV,2025-06,Naive (persistence),0.0,0.0
+SLV,2025-07,Naive (persistence),0.0,0.0
+SLV,2025-08,Naive (persistence),0.0,0.0
+SLV,2025-09,Naive (persistence),0.0,0.0
+SLV,2025-10,Naive (persistence),0.0,0.0
+SLV,2025-11,Naive (persistence),0.0,0.0
+SLV,2025-12,Naive (persistence),0.0,0.0
+SLV,2026-01,Naive (persistence),0.0,0.0
+GTM,2020-02,RF: H (history only),0.29155884010267374,1.0
+GTM,2020-03,RF: H (history only),0.29155884010267374,1.0
+GTM,2020-04,RF: H (history only),0.6487105141761689,1.0
+GTM,2020-05,RF: H (history only),0.37446060106360946,0.0
+GTM,2020-06,RF: H (history only),0.37446060106360946,0.0
+GTM,2020-07,RF: H (history only),0.3525882382745882,0.0
+GTM,2020-08,RF: H (history only),0.29323186426819414,0.0
+GTM,2020-09,RF: H (history only),0.29323186426819414,0.0
+GTM,2020-10,RF: H (history only),0.2884406254575813,0.0
+GTM,2020-11,RF: H (history only),0.3869301782856656,0.0
+GTM,2020-12,RF: H (history only),0.398216178277097,0.0
+GTM,2021-01,RF: H (history only),0.4017989840079941,0.0
+GTM,2021-02,RF: H (history only),0.3995088404897967,0.0
+GTM,2021-03,RF: H (history only),0.3995088404897967,0.0
+GTM,2021-04,RF: H (history only),0.3995088404897967,0.0
+GTM,2021-05,RF: H (history only),0.31746898960977965,0.0
+GTM,2021-06,RF: H (history only),0.3004152017485812,0.0
+GTM,2021-07,RF: H (history only),0.3004152017485812,0.0
+GTM,2021-08,RF: H (history only),0.27835931243265855,0.0
+GTM,2021-09,RF: H (history only),0.27835931243265855,0.0
+GTM,2021-10,RF: H (history only),0.629883297384517,0.0
+GTM,2021-11,RF: H (history only),0.3960595911734102,0.0
+GTM,2021-12,RF: H (history only),0.39322138533892925,0.0
+GTM,2022-01,RF: H (history only),0.37486417802484995,0.0
+GTM,2022-02,RF: H (history only),0.32032285780817643,0.0
+GTM,2022-03,RF: H (history only),0.32032285780817643,0.0
+GTM,2022-04,RF: H (history only),0.3155316189975637,0.0
+GTM,2022-05,RF: H (history only),0.3821660148511494,0.0
+GTM,2022-06,RF: H (history only),0.39345201484258086,0.0
+GTM,2022-07,RF: H (history only),0.39345201484258086,0.0
+GTM,2022-08,RF: H (history only),0.3946677211682223,0.0
+GTM,2022-09,RF: H (history only),0.3946677211682223,0.0
+GTM,2022-10,RF: H (history only),0.3946677211682223,0.0
+GTM,2022-11,RF: H (history only),0.3900825567486423,0.0
+GTM,2022-12,RF: H (history only),0.39201143059626375,0.0
+GTM,2023-01,RF: H (history only),0.39201143059626375,0.0
+GTM,2023-02,RF: H (history only),0.22705987553587167,0.0
+GTM,2023-03,RF: H (history only),0.22705987553587167,0.0
+GTM,2023-04,RF: H (history only),0.22705987553587167,0.0
+GTM,2023-05,RF: H (history only),0.3065817921833613,0.0
+GTM,2023-06,RF: H (history only),0.3065817921833613,0.0
+GTM,2023-07,RF: H (history only),0.3065817921833613,0.0
+GTM,2023-08,RF: H (history only),0.3050792863814846,0.0
+GTM,2023-09,RF: H (history only),0.3050792863814846,0.0
+GTM,2023-10,RF: H (history only),0.3328676511379146,0.0
+GTM,2023-11,RF: H (history only),0.3698187186831469,0.0
+GTM,2023-12,RF: H (history only),0.36558183456182597,0.0
+GTM,2024-01,RF: H (history only),0.36558183456182597,0.0
+GTM,2024-02,RF: H (history only),0.337211271362581,0.0
+GTM,2024-03,RF: H (history only),0.337211271362581,1.0
+GTM,2024-04,RF: H (history only),0.337211271362581,1.0
+GTM,2024-05,RF: H (history only),0.3466654460624756,1.0
+GTM,2024-06,RF: H (history only),0.3466654460624756,0.0
+GTM,2024-07,RF: H (history only),0.3436311318233607,0.0
+GTM,2024-08,RF: H (history only),0.2756237468859453,0.0
+GTM,2024-09,RF: H (history only),0.2756237468859453,0.0
+GTM,2024-10,RF: H (history only),0.6241853570248893,0.0
+GTM,2024-11,RF: H (history only),0.3808597631890462,0.0
+GTM,2024-12,RF: H (history only),0.3808597631890462,0.0
+GTM,2025-01,RF: H (history only),0.3545062694483111,0.0
+GTM,2025-02,RF: H (history only),0.31304021986538527,0.0
+GTM,2025-03,RF: H (history only),0.31304021986538527,0.0
+GTM,2025-04,RF: H (history only),0.31197643424197635,0.0
+GTM,2025-05,RF: H (history only),0.3890869690691956,0.0
+GTM,2025-06,RF: H (history only),0.4003729690606269,0.0
+GTM,2025-07,RF: H (history only),0.403955774791524,0.0
+GTM,2025-08,RF: H (history only),0.3982903559334213,0.0
+GTM,2025-09,RF: H (history only),0.3982903559334213,0.0
+GTM,2025-10,RF: H (history only),0.3982903559334213,0.0
+GTM,2025-11,RF: H (history only),0.39971279223070316,0.0
+GTM,2025-12,RF: H (history only),0.40164166607832463,0.0
+GTM,2026-01,RF: H (history only),0.40164166607832463,0.0
+HND,2020-02,RF: H (history only),0.7038990463492715,1.0
+HND,2020-03,RF: H (history only),0.7517076784095106,1.0
+HND,2020-04,RF: H (history only),0.7517076784095106,1.0
+HND,2020-05,RF: H (history only),0.29296487343549793,0.0
+HND,2020-06,RF: H (history only),0.33098127601223476,0.0
+HND,2020-07,RF: H (history only),0.33098127601223476,0.0
+HND,2020-08,RF: H (history only),0.319131552111385,0.0
+HND,2020-09,RF: H (history only),0.4022828074726771,0.0
+HND,2020-10,RF: H (history only),0.4071613706562329,0.0
+HND,2020-11,RF: H (history only),0.4026280043537225,0.0
+HND,2020-12,RF: H (history only),0.4026280043537225,0.0
+HND,2021-01,RF: H (history only),0.4026280043537225,0.0
+HND,2021-02,RF: H (history only),0.3925390503462626,0.0
+HND,2021-03,RF: H (history only),0.3925390503462626,0.0
+HND,2021-04,RF: H (history only),0.6889648999519029,0.0
+HND,2021-05,RF: H (history only),0.29710160029526894,0.0
+HND,2021-06,RF: H (history only),0.29710160029526894,0.0
+HND,2021-07,RF: H (history only),0.3259786149275463,0.0
+HND,2021-08,RF: H (history only),0.6892195007354256,0.0
+HND,2021-09,RF: H (history only),0.7347559649691724,0.0
+HND,2021-10,RF: H (history only),0.7347559649691724,0.0
+HND,2021-11,RF: H (history only),0.3113060653955149,0.0
+HND,2021-12,RF: H (history only),0.3428424231935097,0.0
+HND,2022-01,RF: H (history only),0.3416366626395331,0.0
+HND,2022-02,RF: H (history only),0.3444056307553136,0.0
+HND,2022-03,RF: H (history only),0.4013989688605434,0.0
+HND,2022-04,RF: H (history only),0.4062775320440992,0.0
+HND,2022-05,RF: H (history only),0.4074746464570942,0.0
+HND,2022-06,RF: H (history only),0.4074746464570942,0.0
+HND,2022-07,RF: H (history only),0.4074746464570942,0.0
+HND,2022-08,RF: H (history only),0.4019273969124504,0.0
+HND,2022-09,RF: H (history only),0.4019273969124504,0.0
+HND,2022-10,RF: H (history only),0.4019273969124504,0.0
+HND,2022-11,RF: H (history only),0.39489452441263206,0.0
+HND,2022-12,RF: H (history only),0.39489452441263206,0.0
+HND,2023-01,RF: H (history only),0.39489452441263206,0.0
+HND,2023-02,RF: H (history only),0.615417759754871,0.0
+HND,2023-03,RF: H (history only),0.615417759754871,0.0
+HND,2023-04,RF: H (history only),0.48923014900658224,0.0
+HND,2023-05,RF: H (history only),0.3062023654288795,0.0
+HND,2023-06,RF: H (history only),0.3062023654288795,0.0
+HND,2023-07,RF: H (history only),0.3062023654288795,0.0
+HND,2023-08,RF: H (history only),0.3754667696528947,0.0
+HND,2023-09,RF: H (history only),0.3772716096770982,0.0
+HND,2023-10,RF: H (history only),0.3752321722805179,0.0
+HND,2023-11,RF: H (history only),0.35456105507139235,0.0
+HND,2023-12,RF: H (history only),0.35456105507139235,0.0
+HND,2024-01,RF: H (history only),0.35456105507139235,0.0
+HND,2024-02,RF: H (history only),0.34629251356025387,0.0
+HND,2024-03,RF: H (history only),0.34629251356025387,0.0
+HND,2024-04,RF: H (history only),0.34629251356025387,0.0
+HND,2024-05,RF: H (history only),0.3394548690072828,0.0
+HND,2024-06,RF: H (history only),0.3394548690072828,0.0
+HND,2024-07,RF: H (history only),0.3394548690072828,0.0
+HND,2024-08,RF: H (history only),0.6857685863961792,0.0
+HND,2024-09,RF: H (history only),0.7358278373621594,0.0
+HND,2024-10,RF: H (history only),0.7358278373621594,0.0
+HND,2024-11,RF: H (history only),0.30551802220587604,0.0
+HND,2024-12,RF: H (history only),0.34353192405872085,0.0
+HND,2025-01,RF: H (history only),0.34353192405872085,0.0
+HND,2025-02,RF: H (history only),0.3394342620694426,0.0
+HND,2025-03,RF: H (history only),0.41472251179220704,0.0
+HND,2025-04,RF: H (history only),0.41823001569106516,0.0
+HND,2025-05,RF: H (history only),0.4096606893746927,0.0
+HND,2025-06,RF: H (history only),0.4096606893746927,0.0
+HND,2025-07,RF: H (history only),0.4096606893746927,0.0
+HND,2025-08,RF: H (history only),0.40186801715100096,0.0
+HND,2025-09,RF: H (history only),0.40186801715100096,0.0
+HND,2025-10,RF: H (history only),0.40186801715100096,0.0
+HND,2025-11,RF: H (history only),0.4016284642030679,0.0
+HND,2025-12,RF: H (history only),0.4016284642030679,0.0
+HND,2026-01,RF: H (history only),0.4016284642030679,0.0
+NIC,2020-02,RF: H (history only),0.6353558257649912,1.0
+NIC,2020-03,RF: H (history only),0.533205030381813,1.0
+NIC,2020-04,RF: H (history only),0.533205030381813,0.0
+NIC,2020-05,RF: H (history only),0.31771404405948755,0.0
+NIC,2020-06,RF: H (history only),0.31840747155842236,0.0
+NIC,2020-07,RF: H (history only),0.31840747155842236,0.0
+NIC,2020-08,RF: H (history only),0.4044962217212516,0.0
+NIC,2020-09,RF: H (history only),0.4044962217212516,0.0
+NIC,2020-10,RF: H (history only),0.4044962217212516,0.0
+NIC,2020-11,RF: H (history only),0.39462995497393977,0.0
+NIC,2020-12,RF: H (history only),0.39462995497393977,0.0
+NIC,2021-01,RF: H (history only),0.39922272618577354,0.0
+NIC,2021-02,RF: H (history only),0.667851219223834,0.0
+NIC,2021-03,RF: H (history only),0.5142748937987607,0.0
+NIC,2021-04,RF: H (history only),0.40477544712638663,0.0
+NIC,2021-05,RF: H (history only),0.32779686651737927,0.0
+NIC,2021-06,RF: H (history only),0.3319759155502524,0.0
+NIC,2021-07,RF: H (history only),0.3295450762832979,0.0
+NIC,2021-08,RF: H (history only),0.6261993756100349,0.0
+NIC,2021-09,RF: H (history only),0.5257981848096293,0.0
+NIC,2021-10,RF: H (history only),0.5257981848096293,0.0
+NIC,2021-11,RF: H (history only),0.3366651206585923,0.0
+NIC,2021-12,RF: H (history only),0.3373585481575271,0.0
+NIC,2022-01,RF: H (history only),0.3373585481575271,0.0
+NIC,2022-02,RF: H (history only),0.4152058843607061,0.0
+NIC,2022-03,RF: H (history only),0.4152058843607061,0.0
+NIC,2022-04,RF: H (history only),0.4152058843607061,0.0
+NIC,2022-05,RF: H (history only),0.3963344817905233,0.0
+NIC,2022-06,RF: H (history only),0.3963344817905233,0.0
+NIC,2022-07,RF: H (history only),0.40092725300235704,0.0
+NIC,2022-08,RF: H (history only),0.4252965532761815,0.0
+NIC,2022-09,RF: H (history only),0.4252965532761815,0.0
+NIC,2022-10,RF: H (history only),0.4252965532761815,0.0
+NIC,2022-11,RF: H (history only),0.38682995280019666,0.0
+NIC,2022-12,RF: H (history only),0.38682995280019666,0.0
+NIC,2023-01,RF: H (history only),0.38682995280019666,0.0
+NIC,2023-02,RF: H (history only),0.4245679744290152,0.0
+NIC,2023-03,RF: H (history only),0.4245679744290152,0.0
+NIC,2023-04,RF: H (history only),0.4245679744290152,0.0
+NIC,2023-05,RF: H (history only),0.33356893661384157,0.0
+NIC,2023-06,RF: H (history only),0.33356893661384157,0.0
+NIC,2023-07,RF: H (history only),0.33356893661384157,0.0
+NIC,2023-08,RF: H (history only),0.3767823323658708,0.0
+NIC,2023-09,RF: H (history only),0.3767823323658708,0.0
+NIC,2023-10,RF: H (history only),0.37385234657600797,0.0
+NIC,2023-11,RF: H (history only),0.33763362117796725,0.0
+NIC,2023-12,RF: H (history only),0.342226392389801,0.0
+NIC,2024-01,RF: H (history only),0.342226392389801,0.0
+NIC,2024-02,RF: H (history only),0.3607496314181089,0.0
+NIC,2024-03,RF: H (history only),0.3607496314181089,0.0
+NIC,2024-04,RF: H (history only),0.3607496314181089,0.0
+NIC,2024-05,RF: H (history only),0.3512315876697522,0.0
+NIC,2024-06,RF: H (history only),0.3512315876697522,0.0
+NIC,2024-07,RF: H (history only),0.3512315876697522,0.0
+NIC,2024-08,RF: H (history only),0.6374745925633968,0.0
+NIC,2024-09,RF: H (history only),0.5348119485133727,0.0
+NIC,2024-10,RF: H (history only),0.5348119485133727,0.0
+NIC,2024-11,RF: H (history only),0.3275020452555017,0.0
+NIC,2024-12,RF: H (history only),0.3281954727544364,0.0
+NIC,2025-01,RF: H (history only),0.3281954727544364,0.0
+NIC,2025-02,RF: H (history only),0.41041078899943934,0.0
+NIC,2025-03,RF: H (history only),0.41041078899943934,0.0
+NIC,2025-04,RF: H (history only),0.41041078899943934,0.0
+NIC,2025-05,RF: H (history only),0.4063356058080966,0.0
+NIC,2025-06,RF: H (history only),0.4063356058080966,0.0
+NIC,2025-07,RF: H (history only),0.4063356058080966,0.0
+NIC,2025-08,RF: H (history only),0.42079582885028494,0.0
+NIC,2025-09,RF: H (history only),0.42079582885028494,0.0
+NIC,2025-10,RF: H (history only),0.42079582885028494,0.0
+NIC,2025-11,RF: H (history only),0.40463494095711844,0.0
+NIC,2025-12,RF: H (history only),0.40463494095711844,0.0
+NIC,2026-01,RF: H (history only),0.40463494095711844,0.0
+SLV,2020-02,RF: H (history only),0.496465374426024,1.0
+SLV,2020-03,RF: H (history only),0.4179390885210034,1.0
+SLV,2020-04,RF: H (history only),0.41408804963788226,1.0
+SLV,2020-05,RF: H (history only),0.3052442848322281,0.0
+SLV,2020-06,RF: H (history only),0.3052442848322281,0.0
+SLV,2020-07,RF: H (history only),0.3052442848322281,0.0
+SLV,2020-08,RF: H (history only),0.40625044942554966,0.0
+SLV,2020-09,RF: H (history only),0.40625044942554966,0.0
+SLV,2020-10,RF: H (history only),0.40625044942554966,0.0
+SLV,2020-11,RF: H (history only),0.4199742479992098,0.0
+SLV,2020-12,RF: H (history only),0.4215115775360571,0.0
+SLV,2021-01,RF: H (history only),0.4215115775360571,0.0
+SLV,2021-02,RF: H (history only),0.39181210220614476,0.0
+SLV,2021-03,RF: H (history only),0.39181210220614476,0.0
+SLV,2021-04,RF: H (history only),0.31344285054242793,0.0
+SLV,2021-05,RF: H (history only),0.31906993476770085,0.0
+SLV,2021-06,RF: H (history only),0.31906993476770085,0.0
+SLV,2021-07,RF: H (history only),0.31906993476770085,0.0
+SLV,2021-08,RF: H (history only),0.49021350564460703,0.0
+SLV,2021-09,RF: H (history only),0.4325139838349357,0.0
+SLV,2021-10,RF: H (history only),0.4286629449518146,0.0
+SLV,2021-11,RF: H (history only),0.32662694443119233,0.0
+SLV,2021-12,RF: H (history only),0.3278510743584873,0.0
+SLV,2022-01,RF: H (history only),0.3278510743584873,0.0
+SLV,2022-02,RF: H (history only),0.40346451770169867,0.0
+SLV,2022-03,RF: H (history only),0.40346451770169867,0.0
+SLV,2022-04,RF: H (history only),0.40346451770169867,0.0
+SLV,2022-05,RF: H (history only),0.4237488021492459,0.0
+SLV,2022-06,RF: H (history only),0.42528613168609325,0.0
+SLV,2022-07,RF: H (history only),0.42528613168609325,0.0
+SLV,2022-08,RF: H (history only),0.40782733427890244,0.0
+SLV,2022-09,RF: H (history only),0.40782733427890244,0.0
+SLV,2022-10,RF: H (history only),0.40782733427890244,0.0
+SLV,2022-11,RF: H (history only),0.3774924129686363,0.0
+SLV,2022-12,RF: H (history only),0.3774924129686363,0.0
+SLV,2023-01,RF: H (history only),0.3774924129686363,0.0
+SLV,2023-02,RF: H (history only),0.33392822941279254,0.0
+SLV,2023-03,RF: H (history only),0.3299178168403103,0.0
+SLV,2023-04,RF: H (history only),0.31931503745522916,0.0
+SLV,2023-05,RF: H (history only),0.3205496893283669,0.0
+SLV,2023-06,RF: H (history only),0.3205496893283669,0.0
+SLV,2023-07,RF: H (history only),0.3205496893283669,0.0
+SLV,2023-08,RF: H (history only),0.36362686163332225,0.0
+SLV,2023-09,RF: H (history only),0.36067377171249043,0.0
+SLV,2023-10,RF: H (history only),0.36067377171249043,0.0
+SLV,2023-11,RF: H (history only),0.3444218669432987,0.0
+SLV,2023-12,RF: H (history only),0.3444218669432987,0.0
+SLV,2024-01,RF: H (history only),0.3426726615021597,0.0
+SLV,2024-02,RF: H (history only),0.3585601492497786,0.0
+SLV,2024-03,RF: H (history only),0.3585601492497786,0.0
+SLV,2024-04,RF: H (history only),0.3585601492497786,0.0
+SLV,2024-05,RF: H (history only),0.32682638272941633,0.0
+SLV,2024-06,RF: H (history only),0.32682638272941633,0.0
+SLV,2024-07,RF: H (history only),0.33084162865310746,0.0
+SLV,2024-08,RF: H (history only),0.49052814493962466,0.0
+SLV,2024-09,RF: H (history only),0.4187798457403925,0.0
+SLV,2024-10,RF: H (history only),0.4166874422214816,0.0
+SLV,2024-11,RF: H (history only),0.3293473685920098,0.0
+SLV,2024-12,RF: H (history only),0.3293473685920098,0.0
+SLV,2025-01,RF: H (history only),0.3293473685920098,0.0
+SLV,2025-02,RF: H (history only),0.4168092141842038,0.0
+SLV,2025-03,RF: H (history only),0.4168092141842038,0.0
+SLV,2025-04,RF: H (history only),0.4168092141842038,0.0
+SLV,2025-05,RF: H (history only),0.42142369472469654,0.0
+SLV,2025-06,RF: H (history only),0.42296102426154386,0.0
+SLV,2025-07,RF: H (history only),0.42296102426154386,0.0
+SLV,2025-08,RF: H (history only),0.4072022139867608,0.0
+SLV,2025-09,RF: H (history only),0.4072022139867608,0.0
+SLV,2025-10,RF: H (history only),0.4072022139867608,0.0
+SLV,2025-11,RF: H (history only),0.4001202147060772,0.0
+SLV,2025-12,RF: H (history only),0.4001202147060772,0.0
+SLV,2026-01,RF: H (history only),0.4001202147060772,0.0
+GTM,2020-02,RF: H + Labor + Policy,0.1917786480275732,1.0
+GTM,2020-03,RF: H + Labor + Policy,0.19463744273554723,1.0
+GTM,2020-04,RF: H + Labor + Policy,0.34556005349626173,1.0
+GTM,2020-05,RF: H + Labor + Policy,0.6937356460816164,0.0
+GTM,2020-06,RF: H + Labor + Policy,0.6289331124404864,0.0
+GTM,2020-07,RF: H + Labor + Policy,0.6739341660293101,0.0
+GTM,2020-08,RF: H + Labor + Policy,0.26907320943329316,0.0
+GTM,2020-09,RF: H + Labor + Policy,0.27145710726707545,0.0
+GTM,2020-10,RF: H + Labor + Policy,0.25772742312638974,0.0
+GTM,2020-11,RF: H + Labor + Policy,0.36304795952330643,0.0
+GTM,2020-12,RF: H + Labor + Policy,0.36473668192025926,0.0
+GTM,2021-01,RF: H + Labor + Policy,0.42919037169938207,0.0
+GTM,2021-02,RF: H + Labor + Policy,0.3424785220220702,0.0
+GTM,2021-03,RF: H + Labor + Policy,0.3275853885255482,0.0
+GTM,2021-04,RF: H + Labor + Policy,0.3621784323731573,0.0
+GTM,2021-05,RF: H + Labor + Policy,0.3001914919961488,0.0
+GTM,2021-06,RF: H + Labor + Policy,0.32550116712068866,0.0
+GTM,2021-07,RF: H + Labor + Policy,0.32284021128577073,0.0
+GTM,2021-08,RF: H + Labor + Policy,0.16926447649026663,0.0
+GTM,2021-09,RF: H + Labor + Policy,0.1726323147640166,0.0
+GTM,2021-10,RF: H + Labor + Policy,0.355895678593475,0.0
+GTM,2021-11,RF: H + Labor + Policy,0.6956535060915772,0.0
+GTM,2021-12,RF: H + Labor + Policy,0.6333999729800448,0.0
+GTM,2022-01,RF: H + Labor + Policy,0.6747527978590148,0.0
+GTM,2022-02,RF: H + Labor + Policy,0.2720365957696005,0.0
+GTM,2022-03,RF: H + Labor + Policy,0.2744204936033827,0.0
+GTM,2022-04,RF: H + Labor + Policy,0.2669044507173571,0.0
+GTM,2022-05,RF: H + Labor + Policy,0.35085377705498916,0.0
+GTM,2022-06,RF: H + Labor + Policy,0.35254249945194194,0.0
+GTM,2022-07,RF: H + Labor + Policy,0.4217865549759355,0.0
+GTM,2022-08,RF: H + Labor + Policy,0.32008564003563095,0.0
+GTM,2022-09,RF: H + Labor + Policy,0.305192506539109,0.0
+GTM,2022-10,RF: H + Labor + Policy,0.3397855503867182,0.0
+GTM,2022-11,RF: H + Labor + Policy,0.35806122494982096,0.0
+GTM,2022-12,RF: H + Labor + Policy,0.41455377017375084,0.0
+GTM,2023-01,RF: H + Labor + Policy,0.4055613133628958,0.0
+GTM,2023-02,RF: H + Labor + Policy,0.1684120074525378,0.0
+GTM,2023-03,RF: H + Labor + Policy,0.1517491904010094,0.0
+GTM,2023-04,RF: H + Labor + Policy,0.1775771490682828,0.0
+GTM,2023-05,RF: H + Labor + Policy,0.6690551376799696,0.0
+GTM,2023-06,RF: H + Labor + Policy,0.607951503902829,0.0
+GTM,2023-07,RF: H + Labor + Policy,0.653780617498683,0.0
+GTM,2023-08,RF: H + Labor + Policy,0.2534292110482799,0.0
+GTM,2023-09,RF: H + Labor + Policy,0.25810706492601826,0.0
+GTM,2023-10,RF: H + Labor + Policy,0.2505910220399926,0.0
+GTM,2023-11,RF: H + Labor + Policy,0.33252081752837376,0.0
+GTM,2023-12,RF: H + Labor + Policy,0.32352873359673445,0.0
+GTM,2024-01,RF: H + Labor + Policy,0.38729892484249845,0.0
+GTM,2024-02,RF: H + Labor + Policy,0.29826992733681196,0.0
+GTM,2024-03,RF: H + Labor + Policy,0.2833767938402901,1.0
+GTM,2024-04,RF: H + Labor + Policy,0.31390991928955897,1.0
+GTM,2024-05,RF: H + Labor + Policy,0.3370230701918209,1.0
+GTM,2024-06,RF: H + Labor + Policy,0.350883896500073,0.0
+GTM,2024-07,RF: H + Labor + Policy,0.3549543659679714,0.0
+GTM,2024-08,RF: H + Labor + Policy,0.16738475091284855,0.0
+GTM,2024-09,RF: H + Labor + Policy,0.16219966965336202,0.0
+GTM,2024-10,RF: H + Labor + Policy,0.3470325955993248,0.0
+GTM,2024-11,RF: H + Labor + Policy,0.6939890054222502,0.0
+GTM,2024-12,RF: H + Labor + Policy,0.6327932737970386,0.0
+GTM,2025-01,RF: H + Labor + Policy,0.6741875253699439,0.0
+GTM,2025-02,RF: H + Labor + Policy,0.27455879270813655,0.0
+GTM,2025-03,RF: H + Labor + Policy,0.27694269054191883,0.0
+GTM,2025-04,RF: H + Labor + Policy,0.2632130064012331,0.0
+GTM,2025-05,RF: H + Labor + Policy,0.3602537005466906,0.0
+GTM,2025-06,RF: H + Labor + Policy,0.35890332595905156,0.0
+GTM,2025-07,RF: H + Labor + Policy,0.4305435719038899,0.0
+GTM,2025-08,RF: H + Labor + Policy,0.3388100997362743,0.0
+GTM,2025-09,RF: H + Labor + Policy,0.32391696623975236,0.0
+GTM,2025-10,RF: H + Labor + Policy,0.35666316807493564,0.0
+GTM,2025-11,RF: H + Labor + Policy,0.372528667905461,0.0
+GTM,2025-12,RF: H + Labor + Policy,0.41922371607408415,0.0
+GTM,2026-01,RF: H + Labor + Policy,0.41657267221769956,0.0
+HND,2020-02,RF: H + Labor + Policy,0.6722326563186597,1.0
+HND,2020-03,RF: H + Labor + Policy,0.8591836520381197,1.0
+HND,2020-04,RF: H + Labor + Policy,0.8591836520381197,1.0
+HND,2020-05,RF: H + Labor + Policy,0.504692294150847,0.0
+HND,2020-06,RF: H + Labor + Policy,0.2844369335832689,0.0
+HND,2020-07,RF: H + Labor + Policy,0.2844369335832689,0.0
+HND,2020-08,RF: H + Labor + Policy,0.25177932582034485,0.0
+HND,2020-09,RF: H + Labor + Policy,0.28570645536776856,0.0
+HND,2020-10,RF: H + Labor + Policy,0.28570645536776856,0.0
+HND,2020-11,RF: H + Labor + Policy,0.40179598704719216,0.0
+HND,2020-12,RF: H + Labor + Policy,0.32514728705519536,0.0
+HND,2021-01,RF: H + Labor + Policy,0.41681849910797586,0.0
+HND,2021-02,RF: H + Labor + Policy,0.29420249430053946,0.0
+HND,2021-03,RF: H + Labor + Policy,0.35039134022994944,0.0
+HND,2021-04,RF: H + Labor + Policy,0.581145547039782,0.0
+HND,2021-05,RF: H + Labor + Policy,0.34040409681393663,0.0
+HND,2021-06,RF: H + Labor + Policy,0.3708383800872215,0.0
+HND,2021-07,RF: H + Labor + Policy,0.34140747559377194,0.0
+HND,2021-08,RF: H + Labor + Policy,0.668830278628043,0.0
+HND,2021-09,RF: H + Labor + Policy,0.8561996019196702,0.0
+HND,2021-10,RF: H + Labor + Policy,0.8561996019196702,0.0
+HND,2021-11,RF: H + Labor + Policy,0.5126384162843178,0.0
+HND,2021-12,RF: H + Labor + Policy,0.290089634383547,0.0
+HND,2022-01,RF: H + Labor + Policy,0.290089634383547,0.0
+HND,2022-02,RF: H + Labor + Policy,0.26399723495295735,0.0
+HND,2022-03,RF: H + Labor + Policy,0.2895223171709137,0.0
+HND,2022-04,RF: H + Labor + Policy,0.2895223171709137,0.0
+HND,2022-05,RF: H + Labor + Policy,0.39090422100746386,0.0
+HND,2022-06,RF: H + Labor + Policy,0.32265211483325407,0.0
+HND,2022-07,RF: H + Labor + Policy,0.40592673306824745,0.0
+HND,2022-08,RF: H + Labor + Policy,0.28818745857862466,0.0
+HND,2022-09,RF: H + Labor + Policy,0.34775989270740687,0.0
+HND,2022-10,RF: H + Labor + Policy,0.4487673385447019,0.0
+HND,2022-11,RF: H + Labor + Policy,0.41063540277454097,0.0
+HND,2022-12,RF: H + Labor + Policy,0.435895846845225,0.0
+HND,2023-01,RF: H + Labor + Policy,0.396507515513414,0.0
+HND,2023-02,RF: H + Labor + Policy,0.6426489928243108,0.0
+HND,2023-03,RF: H + Labor + Policy,0.8266165246916415,0.0
+HND,2023-04,RF: H + Labor + Policy,0.7553604903775153,0.0
+HND,2023-05,RF: H + Labor + Policy,0.5141751635729161,0.0
+HND,2023-06,RF: H + Labor + Policy,0.27888689910574455,0.0
+HND,2023-07,RF: H + Labor + Policy,0.2844585437324164,0.0
+HND,2023-08,RF: H + Labor + Policy,0.22722488916935887,0.0
+HND,2023-09,RF: H + Labor + Policy,0.22722488916935887,0.0
+HND,2023-10,RF: H + Labor + Policy,0.22722488916935887,0.0
+HND,2023-11,RF: H + Labor + Policy,0.37058377121147457,0.0
+HND,2023-12,RF: H + Labor + Policy,0.29356717629832774,0.0
+HND,2024-01,RF: H + Labor + Policy,0.3783924953065847,0.0
+HND,2024-02,RF: H + Labor + Policy,0.2640806495015524,0.0
+HND,2024-03,RF: H + Labor + Policy,0.3164205610648412,0.0
+HND,2024-04,RF: H + Labor + Policy,0.43569786286515666,0.0
+HND,2024-05,RF: H + Labor + Policy,0.3894860503587325,0.0
+HND,2024-06,RF: H + Labor + Policy,0.4161110968788391,0.0
+HND,2024-07,RF: H + Labor + Policy,0.37200153073960807,0.0
+HND,2024-08,RF: H + Labor + Policy,0.6714756044743452,0.0
+HND,2024-09,RF: H + Labor + Policy,0.858575972168865,0.0
+HND,2024-10,RF: H + Labor + Policy,0.858575972168865,0.0
+HND,2024-11,RF: H + Labor + Policy,0.5119616708954036,0.0
+HND,2024-12,RF: H + Labor + Policy,0.2897613376613802,0.0
+HND,2025-01,RF: H + Labor + Policy,0.2897613376613802,0.0
+HND,2025-02,RF: H + Labor + Policy,0.2526360703853017,0.0
+HND,2025-03,RF: H + Labor + Policy,0.28717547660676435,0.0
+HND,2025-04,RF: H + Labor + Policy,0.28717547660676435,0.0
+HND,2025-05,RF: H + Labor + Policy,0.4097358637545318,0.0
+HND,2025-06,RF: H + Labor + Policy,0.3348059312993273,0.0
+HND,2025-07,RF: H + Labor + Policy,0.42475837581531545,0.0
+HND,2025-08,RF: H + Labor + Policy,0.29302047580466417,0.0
+HND,2025-09,RF: H + Labor + Policy,0.3479303305811242,0.0
+HND,2025-10,RF: H + Labor + Policy,0.4514645716778793,0.0
+HND,2025-11,RF: H + Labor + Policy,0.4137106253041929,0.0
+HND,2025-12,RF: H + Labor + Policy,0.438842121110674,0.0
+HND,2026-01,RF: H + Labor + Policy,0.39958273804306593,0.0
+NIC,2020-02,RF: H + Labor + Policy,0.8009181877686832,1.0
+NIC,2020-03,RF: H + Labor + Policy,0.738398542376964,1.0
+NIC,2020-04,RF: H + Labor + Policy,0.738398542376964,0.0
+NIC,2020-05,RF: H + Labor + Policy,0.3025301877699369,0.0
+NIC,2020-06,RF: H + Labor + Policy,0.3025301877699369,0.0
+NIC,2020-07,RF: H + Labor + Policy,0.3025301877699369,0.0
+NIC,2020-08,RF: H + Labor + Policy,0.2567079098591805,0.0
+NIC,2020-09,RF: H + Labor + Policy,0.25421765071749164,0.0
+NIC,2020-10,RF: H + Labor + Policy,0.3478125805203139,0.0
+NIC,2020-11,RF: H + Labor + Policy,0.41795697141647215,0.0
+NIC,2020-12,RF: H + Labor + Policy,0.3836617209963615,0.0
+NIC,2021-01,RF: H + Labor + Policy,0.3400049346027923,0.0
+NIC,2021-02,RF: H + Labor + Policy,0.48694585420013803,0.0
+NIC,2021-03,RF: H + Labor + Policy,0.4009386730173623,0.0
+NIC,2021-04,RF: H + Labor + Policy,0.3091397345891065,0.0
+NIC,2021-05,RF: H + Labor + Policy,0.3502943924857339,0.0
+NIC,2021-06,RF: H + Labor + Policy,0.35106490129342005,0.0
+NIC,2021-07,RF: H + Labor + Policy,0.2915363297331482,0.0
+NIC,2021-08,RF: H + Labor + Policy,0.8056021808594815,0.0
+NIC,2021-09,RF: H + Labor + Policy,0.7431663174946044,0.0
+NIC,2021-10,RF: H + Labor + Policy,0.7431663174946044,0.0
+NIC,2021-11,RF: H + Labor + Policy,0.3042831029747735,0.0
+NIC,2021-12,RF: H + Labor + Policy,0.3042831029747735,0.0
+NIC,2022-01,RF: H + Labor + Policy,0.3042831029747735,0.0
+NIC,2022-02,RF: H + Labor + Policy,0.2796989971575248,0.0
+NIC,2022-03,RF: H + Labor + Policy,0.27720873801583595,0.0
+NIC,2022-04,RF: H + Labor + Policy,0.36990549584144794,0.0
+NIC,2022-05,RF: H + Labor + Policy,0.38637447687569093,0.0
+NIC,2022-06,RF: H + Labor + Policy,0.3596215196474906,0.0
+NIC,2022-07,RF: H + Labor + Policy,0.31759128726064967,0.0
+NIC,2022-08,RF: H + Labor + Policy,0.36749499100789135,0.0
+NIC,2022-09,RF: H + Labor + Policy,0.3708968253629474,0.0
+NIC,2022-10,RF: H + Labor + Policy,0.3467732233015716,0.0
+NIC,2022-11,RF: H + Labor + Policy,0.42208754123305586,0.0
+NIC,2022-12,RF: H + Labor + Policy,0.40747120482705135,0.0
+NIC,2023-01,RF: H + Labor + Policy,0.34214173858580255,0.0
+NIC,2023-02,RF: H + Labor + Policy,0.7191868646642564,0.0
+NIC,2023-03,RF: H + Labor + Policy,0.7191868646642564,0.0
+NIC,2023-04,RF: H + Labor + Policy,0.7191868646642564,0.0
+NIC,2023-05,RF: H + Labor + Policy,0.2824149115811615,0.0
+NIC,2023-06,RF: H + Labor + Policy,0.2824149115811615,0.0
+NIC,2023-07,RF: H + Labor + Policy,0.2824149115811615,0.0
+NIC,2023-08,RF: H + Labor + Policy,0.21815675425978182,0.0
+NIC,2023-09,RF: H + Labor + Policy,0.21250073774997788,0.0
+NIC,2023-10,RF: H + Labor + Policy,0.3032192096610266,0.0
+NIC,2023-11,RF: H + Labor + Policy,0.3793390519368994,0.0
+NIC,2023-12,RF: H + Labor + Policy,0.35711324169201236,0.0
+NIC,2024-01,RF: H + Labor + Policy,0.3145488881300068,0.0
+NIC,2024-02,RF: H + Labor + Policy,0.33009170810140864,0.0
+NIC,2024-03,RF: H + Labor + Policy,0.3385679648578818,0.0
+NIC,2024-04,RF: H + Labor + Policy,0.30636903907891816,0.0
+NIC,2024-05,RF: H + Labor + Policy,0.3830706781148611,0.0
+NIC,2024-06,RF: H + Labor + Policy,0.3707428539366832,0.0
+NIC,2024-07,RF: H + Labor + Policy,0.32169621248549246,0.0
+NIC,2024-08,RF: H + Labor + Policy,0.8009297672780494,0.0
+NIC,2024-09,RF: H + Labor + Policy,0.7384101218863302,0.0
+NIC,2024-10,RF: H + Labor + Policy,0.7384101218863302,0.0
+NIC,2024-11,RF: H + Labor + Policy,0.3114260458486306,0.0
+NIC,2024-12,RF: H + Labor + Policy,0.3114260458486306,0.0
+NIC,2025-01,RF: H + Labor + Policy,0.3114260458486306,0.0
+NIC,2025-02,RF: H + Labor + Policy,0.2637576502068089,0.0
+NIC,2025-03,RF: H + Labor + Policy,0.26126739106512004,0.0
+NIC,2025-04,RF: H + Labor + Policy,0.36079490739407094,0.0
+NIC,2025-05,RF: H + Labor + Policy,0.42482870705448667,0.0
+NIC,2025-06,RF: H + Labor + Policy,0.39018963893570563,0.0
+NIC,2025-07,RF: H + Labor + Policy,0.3464234269537409,0.0
+NIC,2025-08,RF: H + Labor + Policy,0.38097272274705385,0.0
+NIC,2025-09,RF: H + Labor + Policy,0.38718961020630566,0.0
+NIC,2025-10,RF: H + Labor + Policy,0.3545549808495614,0.0
+NIC,2025-11,RF: H + Labor + Policy,0.4290964984252675,0.0
+NIC,2025-12,RF: H + Labor + Policy,0.42092432403506663,0.0
+NIC,2026-01,RF: H + Labor + Policy,0.35056928657233394,0.0
+SLV,2020-02,RF: H + Labor + Policy,0.6801552815769079,1.0
+SLV,2020-03,RF: H + Labor + Policy,0.6334595046798092,1.0
+SLV,2020-04,RF: H + Labor + Policy,0.6566137939603369,1.0
+SLV,2020-05,RF: H + Labor + Policy,0.27154892762901484,0.0
+SLV,2020-06,RF: H + Labor + Policy,0.27154892762901484,0.0
+SLV,2020-07,RF: H + Labor + Policy,0.27154892762901484,0.0
+SLV,2020-08,RF: H + Labor + Policy,0.278389444089543,0.0
+SLV,2020-09,RF: H + Labor + Policy,0.37301558510490496,0.0
+SLV,2020-10,RF: H + Labor + Policy,0.3620042263894671,0.0
+SLV,2020-11,RF: H + Labor + Policy,0.40619780059297034,0.0
+SLV,2020-12,RF: H + Labor + Policy,0.3925081576571304,0.0
+SLV,2021-01,RF: H + Labor + Policy,0.40151562480532216,0.0
+SLV,2021-02,RF: H + Labor + Policy,0.28322164694154034,0.0
+SLV,2021-03,RF: H + Labor + Policy,0.27943488560679425,0.0
+SLV,2021-04,RF: H + Labor + Policy,0.27745967846587105,0.0
+SLV,2021-05,RF: H + Labor + Policy,0.354431459000628,0.0
+SLV,2021-06,RF: H + Labor + Policy,0.2776854463094308,0.0
+SLV,2021-07,RF: H + Labor + Policy,0.28041869889730964,0.0
+SLV,2021-08,RF: H + Labor + Policy,0.6902225737181219,0.0
+SLV,2021-09,RF: H + Labor + Policy,0.6437701603613223,0.0
+SLV,2021-10,RF: H + Labor + Policy,0.6666810861015512,0.0
+SLV,2021-11,RF: H + Labor + Policy,0.27965161089400464,0.0
+SLV,2021-12,RF: H + Labor + Policy,0.27965161089400464,0.0
+SLV,2022-01,RF: H + Labor + Policy,0.27965161089400464,0.0
+SLV,2022-02,RF: H + Labor + Policy,0.28026482908299166,0.0
+SLV,2022-03,RF: H + Labor + Policy,0.3810005473702555,0.0
+SLV,2022-04,RF: H + Labor + Policy,0.3699891886548175,0.0
+SLV,2022-05,RF: H + Labor + Policy,0.3907254176998351,0.0
+SLV,2022-06,RF: H + Labor + Policy,0.38139485356706565,0.0
+SLV,2022-07,RF: H + Labor + Policy,0.3860432419121869,0.0
+SLV,2022-08,RF: H + Labor + Policy,0.31806268254547265,0.0
+SLV,2022-09,RF: H + Labor + Policy,0.3185465502525947,0.0
+SLV,2022-10,RF: H + Labor + Policy,0.3264670269680648,0.0
+SLV,2022-11,RF: H + Labor + Policy,0.3783028387341373,0.0
+SLV,2022-12,RF: H + Labor + Policy,0.30684764884783217,0.0
+SLV,2023-01,RF: H + Labor + Policy,0.31391527603581654,0.0
+SLV,2023-02,RF: H + Labor + Policy,0.6442035561446253,0.0
+SLV,2023-03,RF: H + Labor + Policy,0.6095929380866338,0.0
+SLV,2023-04,RF: H + Labor + Policy,0.6284827643611781,0.0
+SLV,2023-05,RF: H + Labor + Policy,0.24687660183144228,0.0
+SLV,2023-06,RF: H + Labor + Policy,0.24687660183144228,0.0
+SLV,2023-07,RF: H + Labor + Policy,0.24687660183144228,0.0
+SLV,2023-08,RF: H + Labor + Policy,0.23257735244238703,0.0
+SLV,2023-09,RF: H + Labor + Policy,0.33003741784649215,0.0
+SLV,2023-10,RF: H + Labor + Policy,0.3148043107302014,0.0
+SLV,2023-11,RF: H + Labor + Policy,0.3856058883686773,0.0
+SLV,2023-12,RF: H + Labor + Policy,0.3710288167476896,0.0
+SLV,2024-01,RF: H + Labor + Policy,0.379124534666116,0.0
+SLV,2024-02,RF: H + Labor + Policy,0.28504865382812095,0.0
+SLV,2024-03,RF: H + Labor + Policy,0.28647609590740425,0.0
+SLV,2024-04,RF: H + Labor + Policy,0.2986449255892294,0.0
+SLV,2024-05,RF: H + Labor + Policy,0.35191028898731125,0.0
+SLV,2024-06,RF: H + Labor + Policy,0.2863699520303229,0.0
+SLV,2024-07,RF: H + Labor + Policy,0.2858947484022969,0.0
+SLV,2024-08,RF: H + Labor + Policy,0.6810373158634778,0.0
+SLV,2024-09,RF: H + Labor + Policy,0.6362430762372836,0.0
+SLV,2024-10,RF: H + Labor + Policy,0.6593973655178115,0.0
+SLV,2024-11,RF: H + Labor + Policy,0.27292471354006037,0.0
+SLV,2024-12,RF: H + Labor + Policy,0.27292471354006037,0.0
+SLV,2025-01,RF: H + Labor + Policy,0.27292471354006037,0.0
+SLV,2025-02,RF: H + Labor + Policy,0.27953119127889003,0.0
+SLV,2025-03,RF: H + Labor + Policy,0.37204845632824723,0.0
+SLV,2025-04,RF: H + Labor + Policy,0.36331691576221203,0.0
+SLV,2025-05,RF: H + Labor + Policy,0.40958189377646886,0.0
+SLV,2025-06,RF: H + Labor + Policy,0.3964277820322239,0.0
+SLV,2025-07,RF: H + Labor + Policy,0.4048997179888207,0.0
+SLV,2025-08,RF: H + Labor + Policy,0.3201537924582602,0.0
+SLV,2025-09,RF: H + Labor + Policy,0.3206376601653822,0.0
+SLV,2025-10,RF: H + Labor + Policy,0.33176869183578533,0.0
+SLV,2025-11,RF: H + Labor + Policy,0.4030489839974779,0.0
+SLV,2025-12,RF: H + Labor + Policy,0.32222140235256075,0.0
+SLV,2026-01,RF: H + Labor + Policy,0.3262917259967668,0.0
+GTM,2020-02,RF: H + Labor + Policy + Migration (full),0.1675323178270236,1.0
+GTM,2020-03,RF: H + Labor + Policy + Migration (full),0.1849220280894248,1.0
+GTM,2020-04,RF: H + Labor + Policy + Migration (full),0.348145978985831,1.0
+GTM,2020-05,RF: H + Labor + Policy + Migration (full),0.6695643054684326,0.0
+GTM,2020-06,RF: H + Labor + Policy + Migration (full),0.6348042969479709,0.0
+GTM,2020-07,RF: H + Labor + Policy + Migration (full),0.6825881502060547,0.0
+GTM,2020-08,RF: H + Labor + Policy + Migration (full),0.25707716874910086,0.0
+GTM,2020-09,RF: H + Labor + Policy + Migration (full),0.23516744908520043,0.0
+GTM,2020-10,RF: H + Labor + Policy + Migration (full),0.2494197760798743,0.0
+GTM,2020-11,RF: H + Labor + Policy + Migration (full),0.265770821575653,0.0
+GTM,2020-12,RF: H + Labor + Policy + Migration (full),0.27230125951307743,0.0
+GTM,2021-01,RF: H + Labor + Policy + Migration (full),0.4087175441034684,0.0
+GTM,2021-02,RF: H + Labor + Policy + Migration (full),0.31988361241723284,0.0
+GTM,2021-03,RF: H + Labor + Policy + Migration (full),0.3668180761568881,0.0
+GTM,2021-04,RF: H + Labor + Policy + Migration (full),0.37128269561569693,0.0
+GTM,2021-05,RF: H + Labor + Policy + Migration (full),0.21948434334668065,0.0
+GTM,2021-06,RF: H + Labor + Policy + Migration (full),0.20095907840979577,0.0
+GTM,2021-07,RF: H + Labor + Policy + Migration (full),0.21561584440186427,0.0
+GTM,2021-08,RF: H + Labor + Policy + Migration (full),0.15606638911046178,0.0
+GTM,2021-09,RF: H + Labor + Policy + Migration (full),0.13986456120773633,0.0
+GTM,2021-10,RF: H + Labor + Policy + Migration (full),0.34011151701045184,0.0
+GTM,2021-11,RF: H + Labor + Policy + Migration (full),0.668062123293232,0.0
+GTM,2021-12,RF: H + Labor + Policy + Migration (full),0.63300093179457,0.0
+GTM,2022-01,RF: H + Labor + Policy + Migration (full),0.6784553609376647,0.0
+GTM,2022-02,RF: H + Labor + Policy + Migration (full),0.24440240389122433,0.0
+GTM,2022-03,RF: H + Labor + Policy + Migration (full),0.24830506674976568,0.0
+GTM,2022-04,RF: H + Labor + Policy + Migration (full),0.2786224235255721,0.0
+GTM,2022-05,RF: H + Labor + Policy + Migration (full),0.2621655539072041,0.0
+GTM,2022-06,RF: H + Labor + Policy + Migration (full),0.2932588547821337,0.0
+GTM,2022-07,RF: H + Labor + Policy + Migration (full),0.4156842168977883,0.0
+GTM,2022-08,RF: H + Labor + Policy + Migration (full),0.35077616443505266,0.0
+GTM,2022-09,RF: H + Labor + Policy + Migration (full),0.35636605508084934,0.0
+GTM,2022-10,RF: H + Labor + Policy + Migration (full),0.40545414489451387,0.0
+GTM,2022-11,RF: H + Labor + Policy + Migration (full),0.2345187785257384,0.0
+GTM,2022-12,RF: H + Labor + Policy + Migration (full),0.22389705720730976,0.0
+GTM,2023-01,RF: H + Labor + Policy + Migration (full),0.25891632021432764,0.0
+GTM,2023-02,RF: H + Labor + Policy + Migration (full),0.1685634228836529,0.0
+GTM,2023-03,RF: H + Labor + Policy + Migration (full),0.13952162579537253,0.0
+GTM,2023-04,RF: H + Labor + Policy + Migration (full),0.23376578908663487,0.0
+GTM,2023-05,RF: H + Labor + Policy + Migration (full),0.6545664789285354,0.0
+GTM,2023-06,RF: H + Labor + Policy + Migration (full),0.6352032916003335,0.0
+GTM,2023-07,RF: H + Labor + Policy + Migration (full),0.6715502448071436,0.0
+GTM,2023-08,RF: H + Labor + Policy + Migration (full),0.27045849083156853,0.0
+GTM,2023-09,RF: H + Labor + Policy + Migration (full),0.2531955489709541,0.0
+GTM,2023-10,RF: H + Labor + Policy + Migration (full),0.27301436299292087,0.0
+GTM,2023-11,RF: H + Labor + Policy + Migration (full),0.31812891918290703,0.0
+GTM,2023-12,RF: H + Labor + Policy + Migration (full),0.24984263065439893,0.0
+GTM,2024-01,RF: H + Labor + Policy + Migration (full),0.4029051569924822,0.0
+GTM,2024-02,RF: H + Labor + Policy + Migration (full),0.3737867591925803,0.0
+GTM,2024-03,RF: H + Labor + Policy + Migration (full),0.4002285207979162,1.0
+GTM,2024-04,RF: H + Labor + Policy + Migration (full),0.38414674034843466,1.0
+GTM,2024-05,RF: H + Labor + Policy + Migration (full),0.23770382285639968,1.0
+GTM,2024-06,RF: H + Labor + Policy + Migration (full),0.24589939953075685,0.0
+GTM,2024-07,RF: H + Labor + Policy + Migration (full),0.26474935700497954,0.0
+GTM,2024-08,RF: H + Labor + Policy + Migration (full),0.16931050438739503,0.0
+GTM,2024-09,RF: H + Labor + Policy + Migration (full),0.152132227059479,0.0
+GTM,2024-10,RF: H + Labor + Policy + Migration (full),0.36247059612154686,0.0
+GTM,2024-11,RF: H + Labor + Policy + Migration (full),0.6640105637038944,0.0
+GTM,2024-12,RF: H + Labor + Policy + Migration (full),0.6305501817650994,0.0
+GTM,2025-01,RF: H + Labor + Policy + Migration (full),0.6774630668430563,0.0
+GTM,2025-02,RF: H + Labor + Policy + Migration (full),0.25726611027782775,0.0
+GTM,2025-03,RF: H + Labor + Policy + Migration (full),0.24148545250269027,0.0
+GTM,2025-04,RF: H + Labor + Policy + Migration (full),0.25902181518198536,0.0
+GTM,2025-05,RF: H + Labor + Policy + Migration (full),0.2767003294219731,0.0
+GTM,2025-06,RF: H + Labor + Policy + Migration (full),0.27420050943438223,0.0
+GTM,2025-07,RF: H + Labor + Policy + Migration (full),0.40943460088263317,0.0
+GTM,2025-08,RF: H + Labor + Policy + Migration (full),0.320788692382998,0.0
+GTM,2025-09,RF: H + Labor + Policy + Migration (full),0.370453974352656,0.0
+GTM,2025-10,RF: H + Labor + Policy + Migration (full),0.34178598710110203,0.0
+GTM,2025-11,RF: H + Labor + Policy + Migration (full),0.24390455030545957,0.0
+GTM,2025-12,RF: H + Labor + Policy + Migration (full),0.23226745952469294,0.0
+GTM,2026-01,RF: H + Labor + Policy + Migration (full),0.24963717029466348,0.0
+HND,2020-02,RF: H + Labor + Policy + Migration (full),0.6016609795396601,1.0
+HND,2020-03,RF: H + Labor + Policy + Migration (full),0.8422268163439262,1.0
+HND,2020-04,RF: H + Labor + Policy + Migration (full),0.8422268163439262,1.0
+HND,2020-05,RF: H + Labor + Policy + Migration (full),0.4714008194689615,0.0
+HND,2020-06,RF: H + Labor + Policy + Migration (full),0.23599101350639765,0.0
+HND,2020-07,RF: H + Labor + Policy + Migration (full),0.22698149093096212,0.0
+HND,2020-08,RF: H + Labor + Policy + Migration (full),0.22513297268191018,0.0
+HND,2020-09,RF: H + Labor + Policy + Migration (full),0.24166450097532605,0.0
+HND,2020-10,RF: H + Labor + Policy + Migration (full),0.24971061822711874,0.0
+HND,2020-11,RF: H + Labor + Policy + Migration (full),0.3400143998485446,0.0
+HND,2020-12,RF: H + Labor + Policy + Migration (full),0.294179621772551,0.0
+HND,2021-01,RF: H + Labor + Policy + Migration (full),0.31864183345632346,0.0
+HND,2021-02,RF: H + Labor + Policy + Migration (full),0.3617800955703714,0.0
+HND,2021-03,RF: H + Labor + Policy + Migration (full),0.44827104891919584,0.0
+HND,2021-04,RF: H + Labor + Policy + Migration (full),0.5404934001765164,0.0
+HND,2021-05,RF: H + Labor + Policy + Migration (full),0.200608417365449,0.0
+HND,2021-06,RF: H + Labor + Policy + Migration (full),0.3134947198232071,0.0
+HND,2021-07,RF: H + Labor + Policy + Migration (full),0.19328806531024237,0.0
+HND,2021-08,RF: H + Labor + Policy + Migration (full),0.5891370081978635,0.0
+HND,2021-09,RF: H + Labor + Policy + Migration (full),0.8420279554064836,0.0
+HND,2021-10,RF: H + Labor + Policy + Migration (full),0.8420279554064836,0.0
+HND,2021-11,RF: H + Labor + Policy + Migration (full),0.4875984054256998,0.0
+HND,2021-12,RF: H + Labor + Policy + Migration (full),0.24286811445017414,0.0
+HND,2022-01,RF: H + Labor + Policy + Migration (full),0.24666830372002926,0.0
+HND,2022-02,RF: H + Labor + Policy + Migration (full),0.24649290962998385,0.0
+HND,2022-03,RF: H + Labor + Policy + Migration (full),0.252183006425744,0.0
+HND,2022-04,RF: H + Labor + Policy + Migration (full),0.26707919932894736,0.0
+HND,2022-05,RF: H + Labor + Policy + Migration (full),0.31813697782437184,0.0
+HND,2022-06,RF: H + Labor + Policy + Migration (full),0.28844324471768273,0.0
+HND,2022-07,RF: H + Labor + Policy + Migration (full),0.3288931820078651,0.0
+HND,2022-08,RF: H + Labor + Policy + Migration (full),0.3640972273197443,0.0
+HND,2022-09,RF: H + Labor + Policy + Migration (full),0.44517994788545445,0.0
+HND,2022-10,RF: H + Labor + Policy + Migration (full),0.4668198254073798,0.0
+HND,2022-11,RF: H + Labor + Policy + Migration (full),0.25460156115421523,0.0
+HND,2022-12,RF: H + Labor + Policy + Migration (full),0.3670308229964708,0.0
+HND,2023-01,RF: H + Labor + Policy + Migration (full),0.24563102550267912,0.0
+HND,2023-02,RF: H + Labor + Policy + Migration (full),0.5816375898223997,0.0
+HND,2023-03,RF: H + Labor + Policy + Migration (full),0.8130414264807498,0.0
+HND,2023-04,RF: H + Labor + Policy + Migration (full),0.7793091736905642,0.0
+HND,2023-05,RF: H + Labor + Policy + Migration (full),0.5092337591420596,0.0
+HND,2023-06,RF: H + Labor + Policy + Migration (full),0.2764489926842806,0.0
+HND,2023-07,RF: H + Labor + Policy + Migration (full),0.25234436151239675,0.0
+HND,2023-08,RF: H + Labor + Policy + Migration (full),0.2529942986204977,0.0
+HND,2023-09,RF: H + Labor + Policy + Migration (full),0.24310557532110885,0.0
+HND,2023-10,RF: H + Labor + Policy + Migration (full),0.2620391482619389,0.0
+HND,2023-11,RF: H + Labor + Policy + Migration (full),0.32234815454917504,0.0
+HND,2023-12,RF: H + Labor + Policy + Migration (full),0.24959833995472733,0.0
+HND,2024-01,RF: H + Labor + Policy + Migration (full),0.30566769519743325,0.0
+HND,2024-02,RF: H + Labor + Policy + Migration (full),0.38407485149891946,0.0
+HND,2024-03,RF: H + Labor + Policy + Migration (full),0.4521606141265287,0.0
+HND,2024-04,RF: H + Labor + Policy + Migration (full),0.4709682121653204,0.0
+HND,2024-05,RF: H + Labor + Policy + Migration (full),0.24271638641947205,0.0
+HND,2024-06,RF: H + Labor + Policy + Migration (full),0.34549602068529567,0.0
+HND,2024-07,RF: H + Labor + Policy + Migration (full),0.22942212714704188,0.0
+HND,2024-08,RF: H + Labor + Policy + Migration (full),0.601115593749001,0.0
+HND,2024-09,RF: H + Labor + Policy + Migration (full),0.8416604927559481,0.0
+HND,2024-10,RF: H + Labor + Policy + Migration (full),0.8425350884352931,0.0
+HND,2024-11,RF: H + Labor + Policy + Migration (full),0.47634243793419784,0.0
+HND,2024-12,RF: H + Labor + Policy + Migration (full),0.22651781745304786,0.0
+HND,2025-01,RF: H + Labor + Policy + Migration (full),0.22600429189201535,0.0
+HND,2025-02,RF: H + Labor + Policy + Migration (full),0.2563004085530246,0.0
+HND,2025-03,RF: H + Labor + Policy + Migration (full),0.25511329211378064,0.0
+HND,2025-04,RF: H + Labor + Policy + Migration (full),0.28459190358194086,0.0
+HND,2025-05,RF: H + Labor + Policy + Migration (full),0.33162993232946825,0.0
+HND,2025-06,RF: H + Labor + Policy + Migration (full),0.2905718565246775,0.0
+HND,2025-07,RF: H + Labor + Policy + Migration (full),0.3232777274377218,0.0
+HND,2025-08,RF: H + Labor + Policy + Migration (full),0.3274146361623897,0.0
+HND,2025-09,RF: H + Labor + Policy + Migration (full),0.4117973505270489,0.0
+HND,2025-10,RF: H + Labor + Policy + Migration (full),0.44538278998716285,0.0
+HND,2025-11,RF: H + Labor + Policy + Migration (full),0.2663004891127389,0.0
+HND,2025-12,RF: H + Labor + Policy + Migration (full),0.3543189918722216,0.0
+HND,2026-01,RF: H + Labor + Policy + Migration (full),0.2520179752086336,0.0
+NIC,2020-02,RF: H + Labor + Policy + Migration (full),0.7984381911852286,1.0
+NIC,2020-03,RF: H + Labor + Policy + Migration (full),0.7558893176685133,1.0
+NIC,2020-04,RF: H + Labor + Policy + Migration (full),0.7564856719882462,0.0
+NIC,2020-05,RF: H + Labor + Policy + Migration (full),0.2501169007337708,0.0
+NIC,2020-06,RF: H + Labor + Policy + Migration (full),0.25940880818934803,0.0
+NIC,2020-07,RF: H + Labor + Policy + Migration (full),0.24595230944256055,0.0
+NIC,2020-08,RF: H + Labor + Policy + Migration (full),0.22249819618890548,0.0
+NIC,2020-09,RF: H + Labor + Policy + Migration (full),0.2395235424852807,0.0
+NIC,2020-10,RF: H + Labor + Policy + Migration (full),0.3286640644476212,0.0
+NIC,2020-11,RF: H + Labor + Policy + Migration (full),0.3387291117397517,0.0
+NIC,2020-12,RF: H + Labor + Policy + Migration (full),0.340750069967346,0.0
+NIC,2021-01,RF: H + Labor + Policy + Migration (full),0.2673166790556772,0.0
+NIC,2021-02,RF: H + Labor + Policy + Migration (full),0.47466489380095167,0.0
+NIC,2021-03,RF: H + Labor + Policy + Migration (full),0.39743109535400456,0.0
+NIC,2021-04,RF: H + Labor + Policy + Migration (full),0.3769642477887762,0.0
+NIC,2021-05,RF: H + Labor + Policy + Migration (full),0.20295669975148775,0.0
+NIC,2021-06,RF: H + Labor + Policy + Migration (full),0.38176247362842064,0.0
+NIC,2021-07,RF: H + Labor + Policy + Migration (full),0.23838483588069972,0.0
+NIC,2021-08,RF: H + Labor + Policy + Migration (full),0.7917146094156402,0.0
+NIC,2021-09,RF: H + Labor + Policy + Migration (full),0.7543493748625856,0.0
+NIC,2021-10,RF: H + Labor + Policy + Migration (full),0.74845259031721,0.0
+NIC,2021-11,RF: H + Labor + Policy + Migration (full),0.2665543968647852,0.0
+NIC,2021-12,RF: H + Labor + Policy + Migration (full),0.2828000868385473,0.0
+NIC,2022-01,RF: H + Labor + Policy + Migration (full),0.2543449894046895,0.0
+NIC,2022-02,RF: H + Labor + Policy + Migration (full),0.23647202450717722,0.0
+NIC,2022-03,RF: H + Labor + Policy + Migration (full),0.23912428129016686,0.0
+NIC,2022-04,RF: H + Labor + Policy + Migration (full),0.3478510560927424,0.0
+NIC,2022-05,RF: H + Labor + Policy + Migration (full),0.3137256425900976,0.0
+NIC,2022-06,RF: H + Labor + Policy + Migration (full),0.33491848736196317,0.0
+NIC,2022-07,RF: H + Labor + Policy + Migration (full),0.2663202605439175,0.0
+NIC,2022-08,RF: H + Labor + Policy + Migration (full),0.40980112548112885,0.0
+NIC,2022-09,RF: H + Labor + Policy + Migration (full),0.3764190771141252,0.0
+NIC,2022-10,RF: H + Labor + Policy + Migration (full),0.38143898618216965,0.0
+NIC,2022-11,RF: H + Labor + Policy + Migration (full),0.2184354909308797,0.0
+NIC,2022-12,RF: H + Labor + Policy + Migration (full),0.4043548195816917,0.0
+NIC,2023-01,RF: H + Labor + Policy + Migration (full),0.24872459345057568,0.0
+NIC,2023-02,RF: H + Labor + Policy + Migration (full),0.7332090411621321,0.0
+NIC,2023-03,RF: H + Labor + Policy + Migration (full),0.734114181349048,0.0
+NIC,2023-04,RF: H + Labor + Policy + Migration (full),0.7295996981256608,0.0
+NIC,2023-05,RF: H + Labor + Policy + Migration (full),0.26817675232688787,0.0
+NIC,2023-06,RF: H + Labor + Policy + Migration (full),0.26630855952336113,0.0
+NIC,2023-07,RF: H + Labor + Policy + Migration (full),0.2616179137389721,0.0
+NIC,2023-08,RF: H + Labor + Policy + Migration (full),0.21846329883468482,0.0
+NIC,2023-09,RF: H + Labor + Policy + Migration (full),0.22329984635041586,0.0
+NIC,2023-10,RF: H + Labor + Policy + Migration (full),0.3368365504487904,0.0
+NIC,2023-11,RF: H + Labor + Policy + Migration (full),0.32151887660993383,0.0
+NIC,2023-12,RF: H + Labor + Policy + Migration (full),0.33330634692447636,0.0
+NIC,2024-01,RF: H + Labor + Policy + Migration (full),0.2701829443162526,0.0
+NIC,2024-02,RF: H + Labor + Policy + Migration (full),0.3927405867723613,0.0
+NIC,2024-03,RF: H + Labor + Policy + Migration (full),0.3568578550859361,0.0
+NIC,2024-04,RF: H + Labor + Policy + Migration (full),0.353114538707456,0.0
+NIC,2024-05,RF: H + Labor + Policy + Migration (full),0.21560832568395064,0.0
+NIC,2024-06,RF: H + Labor + Policy + Migration (full),0.4311146159246641,0.0
+NIC,2024-07,RF: H + Labor + Policy + Migration (full),0.2828313479633539,0.0
+NIC,2024-08,RF: H + Labor + Policy + Migration (full),0.7997476910866764,0.0
+NIC,2024-09,RF: H + Labor + Policy + Migration (full),0.7558893176685133,0.0
+NIC,2024-10,RF: H + Labor + Policy + Migration (full),0.758681953150306,0.0
+NIC,2024-11,RF: H + Labor + Policy + Migration (full),0.2512134582819898,0.0
+NIC,2024-12,RF: H + Labor + Policy + Migration (full),0.2658475302176161,0.0
+NIC,2025-01,RF: H + Labor + Policy + Migration (full),0.26106576677595617,0.0
+NIC,2025-02,RF: H + Labor + Policy + Migration (full),0.22311435727823273,0.0
+NIC,2025-03,RF: H + Labor + Policy + Migration (full),0.21765722507731014,0.0
+NIC,2025-04,RF: H + Labor + Policy + Migration (full),0.32862870256906646,0.0
+NIC,2025-05,RF: H + Labor + Policy + Migration (full),0.32520282775660375,0.0
+NIC,2025-06,RF: H + Labor + Policy + Migration (full),0.347746167585677,0.0
+NIC,2025-07,RF: H + Labor + Policy + Migration (full),0.26565808403859575,0.0
+NIC,2025-08,RF: H + Labor + Policy + Migration (full),0.3916176590412856,0.0
+NIC,2025-09,RF: H + Labor + Policy + Migration (full),0.3619217625120212,0.0
+NIC,2025-10,RF: H + Labor + Policy + Migration (full),0.3757888237553515,0.0
+NIC,2025-11,RF: H + Labor + Policy + Migration (full),0.2335888833079132,0.0
+NIC,2025-12,RF: H + Labor + Policy + Migration (full),0.4093278716512008,0.0
+NIC,2026-01,RF: H + Labor + Policy + Migration (full),0.29176997438580055,0.0
+SLV,2020-02,RF: H + Labor + Policy + Migration (full),0.7027387816510595,1.0
+SLV,2020-03,RF: H + Labor + Policy + Migration (full),0.6641826986859825,1.0
+SLV,2020-04,RF: H + Labor + Policy + Migration (full),0.6789536559877789,1.0
+SLV,2020-05,RF: H + Labor + Policy + Migration (full),0.24338869232329696,0.0
+SLV,2020-06,RF: H + Labor + Policy + Migration (full),0.24566976946287228,0.0
+SLV,2020-07,RF: H + Labor + Policy + Migration (full),0.22997500859024858,0.0
+SLV,2020-08,RF: H + Labor + Policy + Migration (full),0.2076963499804103,0.0
+SLV,2020-09,RF: H + Labor + Policy + Migration (full),0.28774687535870525,0.0
+SLV,2020-10,RF: H + Labor + Policy + Migration (full),0.29356758329921856,0.0
+SLV,2020-11,RF: H + Labor + Policy + Migration (full),0.3177388713203553,0.0
+SLV,2020-12,RF: H + Labor + Policy + Migration (full),0.31656322343930915,0.0
+SLV,2021-01,RF: H + Labor + Policy + Migration (full),0.35204523150334827,0.0
+SLV,2021-02,RF: H + Labor + Policy + Migration (full),0.33605617634731894,0.0
+SLV,2021-03,RF: H + Labor + Policy + Migration (full),0.3034305099375587,0.0
+SLV,2021-04,RF: H + Labor + Policy + Migration (full),0.29717193189528646,0.0
+SLV,2021-05,RF: H + Labor + Policy + Migration (full),0.2934541789802052,0.0
+SLV,2021-06,RF: H + Labor + Policy + Migration (full),0.23711319385316043,0.0
+SLV,2021-07,RF: H + Labor + Policy + Migration (full),0.1361971450379305,0.0
+SLV,2021-08,RF: H + Labor + Policy + Migration (full),0.702643561620501,0.0
+SLV,2021-09,RF: H + Labor + Policy + Migration (full),0.6556988586120795,0.0
+SLV,2021-10,RF: H + Labor + Policy + Migration (full),0.6753807223982689,0.0
+SLV,2021-11,RF: H + Labor + Policy + Migration (full),0.26001320628452373,0.0
+SLV,2021-12,RF: H + Labor + Policy + Migration (full),0.2367227869549271,0.0
+SLV,2022-01,RF: H + Labor + Policy + Migration (full),0.24056213055633902,0.0
+SLV,2022-02,RF: H + Labor + Policy + Migration (full),0.21205411679989106,0.0
+SLV,2022-03,RF: H + Labor + Policy + Migration (full),0.30398938881679965,0.0
+SLV,2022-04,RF: H + Labor + Policy + Migration (full),0.31543607463927054,0.0
+SLV,2022-05,RF: H + Labor + Policy + Migration (full),0.29912186223721887,0.0
+SLV,2022-06,RF: H + Labor + Policy + Migration (full),0.28240101884011287,0.0
+SLV,2022-07,RF: H + Labor + Policy + Migration (full),0.3107340234029728,0.0
+SLV,2022-08,RF: H + Labor + Policy + Migration (full),0.3428778147723823,0.0
+SLV,2022-09,RF: H + Labor + Policy + Migration (full),0.3328806110681503,0.0
+SLV,2022-10,RF: H + Labor + Policy + Migration (full),0.35600839026255954,0.0
+SLV,2022-11,RF: H + Labor + Policy + Migration (full),0.37945168199766316,0.0
+SLV,2022-12,RF: H + Labor + Policy + Migration (full),0.281674163724228,0.0
+SLV,2023-01,RF: H + Labor + Policy + Migration (full),0.15698788244784548,0.0
+SLV,2023-02,RF: H + Labor + Policy + Migration (full),0.6629832578507124,0.0
+SLV,2023-03,RF: H + Labor + Policy + Migration (full),0.6362130248172909,0.0
+SLV,2023-04,RF: H + Labor + Policy + Migration (full),0.658972286943449,0.0
+SLV,2023-05,RF: H + Labor + Policy + Migration (full),0.2864580202384869,0.0
+SLV,2023-06,RF: H + Labor + Policy + Migration (full),0.256458836188574,0.0
+SLV,2023-07,RF: H + Labor + Policy + Migration (full),0.2533357553148531,0.0
+SLV,2023-08,RF: H + Labor + Policy + Migration (full),0.19971693491083126,0.0
+SLV,2023-09,RF: H + Labor + Policy + Migration (full),0.2828306900119775,0.0
+SLV,2023-10,RF: H + Labor + Policy + Migration (full),0.28107024970562844,0.0
+SLV,2023-11,RF: H + Labor + Policy + Migration (full),0.31244974736224934,0.0
+SLV,2023-12,RF: H + Labor + Policy + Migration (full),0.368190643289597,0.0
+SLV,2024-01,RF: H + Labor + Policy + Migration (full),0.3977797232815511,0.0
+SLV,2024-02,RF: H + Labor + Policy + Migration (full),0.34272801228596544,0.0
+SLV,2024-03,RF: H + Labor + Policy + Migration (full),0.33056284508086065,0.0
+SLV,2024-04,RF: H + Labor + Policy + Migration (full),0.3550404177638031,0.0
+SLV,2024-05,RF: H + Labor + Policy + Migration (full),0.3462164559777037,0.0
+SLV,2024-06,RF: H + Labor + Policy + Migration (full),0.2901319251469394,0.0
+SLV,2024-07,RF: H + Labor + Policy + Migration (full),0.16484782931698355,0.0
+SLV,2024-08,RF: H + Labor + Policy + Migration (full),0.7021207661155081,0.0
+SLV,2024-09,RF: H + Labor + Policy + Migration (full),0.6612439691780778,0.0
+SLV,2024-10,RF: H + Labor + Policy + Migration (full),0.6773303873476424,0.0
+SLV,2024-11,RF: H + Labor + Policy + Migration (full),0.25829011268886254,0.0
+SLV,2024-12,RF: H + Labor + Policy + Migration (full),0.2460184573544823,0.0
+SLV,2025-01,RF: H + Labor + Policy + Migration (full),0.23608781010315286,0.0
+SLV,2025-02,RF: H + Labor + Policy + Migration (full),0.22653129603468114,0.0
+SLV,2025-03,RF: H + Labor + Policy + Migration (full),0.3043936256287245,0.0
+SLV,2025-04,RF: H + Labor + Policy + Migration (full),0.3015254752865244,0.0
+SLV,2025-05,RF: H + Labor + Policy + Migration (full),0.31598890413024366,0.0
+SLV,2025-06,RF: H + Labor + Policy + Migration (full),0.29068322062398716,0.0
+SLV,2025-07,RF: H + Labor + Policy + Migration (full),0.32748783349700544,0.0
+SLV,2025-08,RF: H + Labor + Policy + Migration (full),0.34861823487985427,0.0
+SLV,2025-09,RF: H + Labor + Policy + Migration (full),0.331529157344266,0.0
+SLV,2025-10,RF: H + Labor + Policy + Migration (full),0.3443451176524826,0.0
+SLV,2025-11,RF: H + Labor + Policy + Migration (full),0.3396870702270541,0.0
+SLV,2025-12,RF: H + Labor + Policy + Migration (full),0.2704119339014295,0.0
+SLV,2026-01,RF: H + Labor + Policy + Migration (full),0.17125250743725431,0.0

@@ -1,0 +1,69 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{wb_bilateral}
+\citation{iom_haiti}
+\citation{wb_bilateral}
+\citation{iom_haiti}
+\citation{mpi_trump2}
+\citation{dhs_chnv2025}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Mean personal remittances received as a percentage of GDP, 2000 to latest, twenty-two LA countries (WDI \texttt  {BX.TRF.PWKR.DT.GD.ZS}). Red bars are above the ten-percent dependence threshold.}}{1}{figure.caption.1}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{fig:scope}{{1}{1}{Mean personal remittances received as a percentage of GDP, 2000 to latest, twenty-two LA countries (WDI \texttt {BX.TRF.PWKR.DT.GD.ZS}). Red bars are above the ten-percent dependence threshold}{figure.caption.1}{}}
+\citation{imf_ara}
+\citation{imf_sll}
+\citation{kleinberg2015}
+\citation{muellerrauh2018}
+\citation{bohme2020}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Remittance source-country shares for the six LA countries above the ten-percent dependence threshold. Compiled from the World Bank Bilateral Remittance Matrix \citep  {wb_bilateral}, cross-checked against central-bank publications (Bank of Jamaica, BANGUAT, BCH, BCR, BCN) and the IOM Haiti diaspora profile \citep  {iom_haiti}.}}{2}{table.caption.2}\protected@file@percent }
+\newlabel{tab:source}{{1}{2}{Remittance source-country shares for the six LA countries above the ten-percent dependence threshold. Compiled from the World Bank Bilateral Remittance Matrix \citep {wb_bilateral}, cross-checked against central-bank publications (Bank of Jamaica, BANGUAT, BCH, BCR, BCN) and the IOM Haiti diaspora profile \citep {iom_haiti}}{table.caption.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Data}{2}{section.2}\protected@file@percent }
+\newlabel{sec:scope}{{2}{2}{Data}{section.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Target definition and decision setup}{3}{section.3}\protected@file@percent }
+\newlabel{sec:target}{{3}{3}{Target definition and decision setup}{section.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Outcome variable}{3}{subsection.3.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Onset versus incidence as targets for the reserves decision. The onset target answers a different question than the FX-reserves manager is asking.}}{3}{table.caption.3}\protected@file@percent }
+\newlabel{tab:onset_vs_inc}{{2}{3}{Onset versus incidence as targets for the reserves decision. The onset target answers a different question than the FX-reserves manager is asking}{table.caption.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Nominal monthly YoY remittance growth (blue) per country. Dashed line at $\tau = -5\%$. Red bands mark stress months. Headers show each country's remittances/GDP ratio and total stress months in the panel.}}{4}{figure.caption.4}\protected@file@percent }
+\newlabel{fig:stress}{{2}{4}{Nominal monthly YoY remittance growth (blue) per country. Dashed line at $\tau = -5\%$. Red bands mark stress months. Headers show each country's remittances/GDP ratio and total stress months in the panel}{figure.caption.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Decision framework}{4}{subsection.3.2}\protected@file@percent }
+\newlabel{sec:cost}{{3.2}{4}{Decision framework}{subsection.3.2}{}}
+\citation{bohme2020}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Feature engineering}{5}{section.4}\protected@file@percent }
+\newlabel{sec:features}{{4}{5}{Feature engineering}{section.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Per-feature transformation and lag for the 21-feature design matrix. CCF diagnostics were used only to confirm the sign and magnitude of each relationship, not to choose lags.}}{5}{table.caption.5}\protected@file@percent }
+\newlabel{tab:transforms}{{3}{5}{Per-feature transformation and lag for the 21-feature design matrix. CCF diagnostics were used only to confirm the sign and magnitude of each relationship, not to choose lags}{table.caption.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Model setup}{6}{section.5}\protected@file@percent }
+\newlabel{sec:model}{{5}{6}{Model setup}{section.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Incidence target balance ($h = 3$). Left: stacked observation counts per country and pooled, $y=1$ in red. Right: positive rate per country, pooled base rate of 10.3\% marked.}}{6}{figure.caption.6}\protected@file@percent }
+\newlabel{fig:balance}{{3}{6}{Incidence target balance ($h = 3$). Left: stacked observation counts per country and pooled, $y=1$ in red. Right: positive rate per country, pooled base rate of 10.3\% marked}{figure.caption.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Results}{7}{section.6}\protected@file@percent }
+\newlabel{sec:results}{{6}{7}{Results}{section.6}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Headline grid on the four-country panel. The full RF model slightly outperforms the naive baseline on AUC (0.714 vs 0.705), and the migration block increases AUC by 0.045 over history alone. Test base rate 0.049, $n=288$.}}{7}{table.caption.7}\protected@file@percent }
+\newlabel{tab:headline}{{4}{7}{Headline grid on the four-country panel. The full RF model slightly outperforms the naive baseline on AUC (0.714 vs 0.705), and the migration block increases AUC by 0.045 over history alone. Test base rate 0.049, $n=288$}{table.caption.7}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces ROC (left) and precision-recall (right) curves on the four-country panel. The full RF (red) is generally above the naive baseline (grey) on ROC; on PR the picture is more nuanced because AP weights the top of the ranking heavily. Dashed line on PR panel is the test base rate.}}{8}{figure.caption.8}\protected@file@percent }
+\newlabel{fig:roc_pr}{{4}{8}{ROC (left) and precision-recall (right) curves on the four-country panel. The full RF (red) is generally above the naive baseline (grey) on ROC; on PR the picture is more nuanced because AP weights the top of the ranking heavily. Dashed line on PR panel is the test base rate}{figure.caption.8}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces In-sample versus out-of-sample diagnostic on the four-country panel. The roughly 0.20-AUC gap is consistent with regime change between the training-dominated pre-2020 era and the test-dominated post-2020 era.}}{8}{table.caption.9}\protected@file@percent }
+\newlabel{tab:insample}{{5}{8}{In-sample versus out-of-sample diagnostic on the four-country panel. The roughly 0.20-AUC gap is consistent with regime change between the training-dominated pre-2020 era and the test-dominated post-2020 era}{table.caption.9}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Per-country breakdown of the full RF model on the rolling-CV test set. Three of four countries clear AUC 0.96, but positives are sparse and country-level estimates are noisy; Guatemala is the main outlier.}}{8}{table.caption.10}\protected@file@percent }
+\newlabel{tab:percountry}{{6}{8}{Per-country breakdown of the full RF model on the rolling-CV test set. Three of four countries clear AUC 0.96, but positives are sparse and country-level estimates are noisy; Guatemala is the main outlier}{table.caption.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}Cost-optimal cutoff in practice}{8}{section.7}\protected@file@percent }
+\newlabel{sec:cost_practice}{{7}{8}{Cost-optimal cutoff in practice}{section.7}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Expected loss as a function of cutoff for the winning RF specification, with $v_p = 1$ and $v_d = 7$. The cost-optimal cutoff sits above the canonical 0.5 because, at the panel's low base rate and with class-balanced training, the asymmetric cost still rewards a selective trigger rule once the model's probabilities have been rescaled.}}{9}{figure.caption.11}\protected@file@percent }
+\newlabel{fig:cost}{{5}{9}{Expected loss as a function of cutoff for the winning RF specification, with $v_p = 1$ and $v_d = 7$. The cost-optimal cutoff sits above the canonical 0.5 because, at the panel's low base rate and with class-balanced training, the asymmetric cost still rewards a selective trigger rule once the model's probabilities have been rescaled}{figure.caption.11}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces Decision-cost table for the winning RF specification on the four-country panel at $v_d/v_p = 7$. The cost-optimal rule draws the line in about one month out of eight and reduces expected loss by 8.5 percent below the symmetric default and 23.6 percent below Youden's J.}}{9}{table.caption.12}\protected@file@percent }
+\newlabel{tab:decision}{{7}{9}{Decision-cost table for the winning RF specification on the four-country panel at $v_d/v_p = 7$. The cost-optimal rule draws the line in about one month out of eight and reduces expected loss by 8.5 percent below the symmetric default and 23.6 percent below Youden's J}{table.caption.12}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8}Conclusion and limitations}{9}{section.8}\protected@file@percent }
+\newlabel{sec:conclusion}{{8}{9}{Conclusion and limitations}{section.8}{}}
+\bibcite{bohme2020}{{1}{2020}{{Böhme, Gröger \& Stöhr}}{{}}}
+\bibcite{kleinberg2015}{{2}{2015}{{Kleinberg et al.}}{{}}}
+\bibcite{muellerrauh2018}{{3}{2018}{{Mueller \& Rauh}}{{}}}
+\bibcite{wb_bilateral}{{4}{2024}{{World Bank}}{{}}}
+\bibcite{iom_haiti}{{5}{2024}{{IOM}}{{}}}
+\bibcite{mpi_trump2}{{6}{2025}{{MPI}}{{}}}
+\bibcite{dhs_chnv2025}{{7}{2025}{{DHS}}{{}}}
+\bibcite{imf_ara}{{8}{2016}{{IMF}}{{}}}
+\bibcite{imf_sll}{{9}{2020}{{IMF}}{{}}}
+\gdef \@abspage@last{10}

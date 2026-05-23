@@ -1,0 +1,371 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.95in]{geometry}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath, amssymb}
+\usepackage[round]{natbib}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{fancyvrb}
+\fvset{frame=single, fontsize=\footnotesize, framesep=4pt, xleftmargin=4pt, xrightmargin=4pt}
+\setlist{nosep, leftmargin=*}
+\hypersetup{colorlinks=true, linkcolor=blue!50!black, citecolor=blue!50!black, urlcolor=blue!50!black}
+\captionsetup{font=small, labelfont=bf}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+
+\title{Forecasting Remittance Stress for FX Reserve Management: \\
+    \large Evidence from Central America Using Google Trends}
+\author{Xianrui Cao \and Cherryl Chico \and Elvis Casco}
+\date{}
+
+\begin{document}
+\maketitle
+
+
+\section{Introduction}
+
+Central banks across Latin America (LA) face a recurring problem on the FX-reserves desk. A handful of large recurring USD inflows fund hard-currency liquidity, and a sudden weakness in any one of them forces the bank to choose between drawing reserves at a market that has already moved against it or arranging emergency liquidity at a sharp premium. Among those inflows, worker remittances are the one that arrives every month in large amounts and remains directly exposed to short-run policy and labour-market shocks at the destination, which makes them simultaneously the most useful and the most fragile USD source in the system.
+
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.62\textwidth]{../fig/01_dependence_ranking.png}
+    \caption{Mean personal remittances received as a percentage of GDP, 2000 to latest, twenty-two LA countries (WDI \texttt{BX.TRF.PWKR.DT.GD.ZS}). Red bars are above the ten-percent dependence threshold.}
+    \label{fig:scope}
+\end{figure}
+
+For six LA economies, remittances are not one inflow among many but the dominant private USD source. In El Salvador, Honduras, Jamaica, Guatemala, and Nicaragua, and in Haiti, personal remittances exceed ten percent of GDP on average over the past two decades, several times the size of net FDI and comparable to total merchandise exports. Figure~\ref{fig:scope} ranks twenty-two LA countries and shows that the six economies clear the ten-percent line. For four out of the six countries, remittance dependence is not only large but also concentrated in a single source country. Table~\ref{tab:source} shows that Guatemala, Honduras, El Salvador, and Nicaragua draw between 82 and 97 percent of remittance inflows from the United States, so their corridors respond to a common set of US-side shocks.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{l r l}
+\toprule
+\textbf{Country} & \textbf{US share} & \textbf{Other sources ($\ge 5\%$)} \\
+\midrule
+GTM & 92--97\% & --- \\
+HND & 91\% & --- \\
+SLV & $\sim$90\% & --- \\
+NIC & 82\% & Costa Rica 7\%, Spain 6\% \\
+\midrule
+HTI & $\sim$75\% & Canada $\sim$10\%, France $\sim$5\% \\
+JAM & 68\% & United Kingdom 14\%, Canada 9\% \\
+\bottomrule
+\end{tabular}
+\caption{Remittance source-country shares for the six LA countries above the ten-percent dependence threshold. Compiled from the World Bank Bilateral Remittance Matrix \citep{wb_bilateral}, cross-checked against central-bank publications (Bank of Jamaica, BANGUAT, BCH, BCR, BCN) and the IOM Haiti diaspora profile \citep{iom_haiti}.}
+\label{tab:source}
+\end{table}
+
+The relevance of this problem is immediate. Since January 2025 the second Trump administration has escalated ICE removal operations across the United States, expanded workplace enforcement and interior arrests \citep{mpi_trump2}, and terminated the CHNV humanitarian parole programme that had regularised inflows from Cuba, Haiti, Nicaragua, and Venezuela since 2023 \citep{dhs_chnv2025}. For the central banks of the dependence-heavy countries listed above this is a sustained negative shock to the size and earning capacity of the diaspora that funds their dominant USD inflow, unfolding in real time on a one-to-two-quarter visible horizon. The reserve management procedure these countries already run is now being stress-tested by a policy environment that the model needs to track quarter by quarter.
+
+Each quarter the FX-reserves desk weighs reserves against an adequacy benchmark of three to six months of imports plus short-term external debt service \citep{imf_ara} and expected USD inflows from remittances, then decides whether to activate a precautionary facility such as the IMF Short-Term Liquidity Line \citep{imf_sll}, whose carry is manageable while absorbing a shortfall without coverage forces emergency liquidity at a sharp premium. The missing input is a calibrated probability $\Pr(\text{stress in next } h \text{ months})$ that turns this binary, cost-asymmetric choice into a mechanical decision rule, the structure \citet{kleinberg2015} call a prediction policy problem.
+
+To produce that probability we adopt the panel-forecasting frame of \citet{muellerrauh2018}, originally built to predict rare political-violence events on country panels using text-based features. The structural match is close because monthly remittance stress is rare, clusters into spells, requires leakage-protected rolling evaluation because of strong within-country autocorrelation, and plausibly correlates with origin-side migration intent measurable in real time from Google Trends \citep{bohme2020}.  We adapt the methodology on two dimensions: incidence rather than onset (Section~\ref{sec:target}) because the reserve manager needs reserves to cover any shortfall in the horizon, and a cost-asymmetric cutoff (Section~\ref{sec:cost}) because the bank's loss function is asymmetric in error types.
+
+\section{Data}\label{sec:scope}
+
+The variable of interest is monthly remittance inflows to each panel country. The data cover El Salvador, Honduras, Guatemala, and Nicaragua at monthly frequency from January 2006 to the most recent month, and are sourced directly from each country's central bank website. The start date is the earliest at which all right-hand-side providers below are available simultaneously, so the panel is balanced from the first observation. Series are in nominal USD, which is the unit in which reserves and precautionary USD facilities are denominated.
+
+The features cover information on origin-side migration intent from Google Trends, U.S.\ migrant-sector labour market, and U.S.\ immigration policy regimes. Google Trends consists of search-interest indices for a Spanish keyword list, queried separately at each origin country and against \texttt{geo=US}. The U.S.\ Bureau of Labor Statistics, accessed through FRED, supplies sector unemployment rates for the diaspora's main employers. U.S.\ immigration policy regime dates come from the Department of Homeland Security and the Migration Policy Institute, coded as step-function dummies (\texttt{title42}, \texttt{chnv}, \texttt{enforcement\_2025}).
+
+\section{Target definition and decision setup}\label{sec:target}
+
+\subsection{Outcome variable}
+
+The target is built from nominal year-on-year remittance growth. With $\text{rem}_{i,t}$ denoting nominal USD remittances received by country $i$ in month $t$, the growth rate is
+\[
+g_{i,t} = \frac{\text{rem}_{i,t}}{\text{rem}_{i,t-12}} - 1.
+\]
+A month is in stress when growth crosses an absolute threshold, $s_{i,t} = \mathbf{1}[g_{i,t} \le \tau]$ with $\tau = -0.05$, and the forecast target is stress incidence over the next three months,
+\[
+y_{i,t} = \mathbf{1}\!\left[\exists\, k \in \{1, \dots, h\} \text{ such that } s_{i,t+k}=1\right],
+\]
+with $h = 3$. The four design choices behind the set-up:
+
+\begin{itemize}
+    \item \textbf{Year-on-year growth.} Central banks already monitor remittance inflows in YoY terms because month-on-month change carries large seasonal swings that obscure the underlying trend.
+    \item \textbf{Horizon $h = 3$.} The quarterly cadence matches the central bank's monetary-programme reviews, FX-intervention rules, and precautionary-line decisions, so a three-month forecast produces a prediction for the quarter the bank is about to enter.
+    \item \textbf{Threshold $\tau = -0.05$.} A five-percent YoY drop translates to roughly 0.5 to 1 percentage point of GDP for the panel countries (remittances run 15 to 25 percent of GDP), material against the three-to-six-months-of-imports adequacy benchmark cited in the introduction. The threshold yields per-country base rates of 4 to 8 percent monthly and around 10 percent pooled at the $h=3$ incidence target; $\tau = 0$ pushes the base rate above 25 percent and catches routine variation, $\tau = -0.10$ leaves too few positives.
+    \item \textbf{Incidence rather than onset.} Reserves are drawn for any shortfall in the horizon, including continuation months, so incidence answers the reserve-adequacy question that onset does not (Table~\ref{tab:onset_vs_inc}). Onset is kept in the codebase as a robustness check.
+\end{itemize}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{p{6cm} l l}
+\toprule
+\textbf{Decision question} & \textbf{Onset answers} & \textbf{Incidence answers} \\
+\midrule
+Do I need to open a new precautionary line? & yes & partial \\
+Will reserves be drawn for any shortfall in the next $h$ months? & no (misses continuing months) & \textbf{yes} \\
+Is reserve adequacy sufficient over the next quarter? & no & \textbf{yes} \\
+\bottomrule
+\end{tabular}
+\caption{Onset versus incidence as targets for the reserves decision. The onset target answers a different question than the FX-reserves manager is asking.}
+\label{tab:onset_vs_inc}
+\end{table}
+
+
+
+Figure~\ref{fig:stress} plots the resulting stress bands per country on the nominal monthly YoY series. Two clusters dominate and are consistent across all four countries: the 2008--2010 Great Recession, when the US labour-market collapse hit the diaspora's earnings simultaneously, and the 2020 COVID shock, when remittances briefly contracted before US stimulus reversed the move. The CHNV humanitarian parole programme (January 2023 to February 2025) lifted legal arrivals and pushed the remittance level up, which suppresses YoY stress bands across the panel during the programme's lifetime; the CHNV termination and the 2025 ICE enforcement escalation are beginning to feed through as fresh stress months at the right edge of the window. Nicaragua's quiet 2018--2023 stretch reflects a different mechanism. The sustained outflow of migrants after the 2018 political crisis raised the remittance level enough that monthly YoY rarely turned negative.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.93\textwidth]{../fig/02_stress_bands_selected.png}
+    \caption{Nominal monthly YoY remittance growth (blue) per country. Dashed line at $\tau = -5\%$. Red bands mark stress months. Headers show each country's remittances/GDP ratio and total stress months in the panel.}
+    \label{fig:stress}
+\end{figure}
+
+\subsection{Decision framework}\label{sec:cost}
+
+The FX-reserves desk's monthly choice is binary: maintain reserves and absorb any shortfall at the prevailing market rate ($a=0$), or draw a precautionary USD credit line in advance so funding is in place when the shock arrives ($a=1$). The forecaster's job is to supply $\hat p_t = \Pr(y_t = 1)$ and the bank converts it into action through a cutoff $c \in [0,1]$,
+\[
+a_t = \mathbf{1}\!\left[\hat p_t > c\right].
+\]
+Letting $v_p$ denote the carry cost on a drawn line and $v_d$ the emergency-liquidity premium incurred when stress hits without coverage, the per-period loss as a function of the action and the realised outcome is
+\[
+\ell(a, y) =
+\begin{cases}
+0 & a=0,\ y=0 \quad (\text{quiet, no draw}) \\
+v_d & a=0,\ y=1 \quad (\text{stress hits, no coverage}) \\
+v_p & a=1,\ y=0 \quad (\text{quiet, unnecessary draw}) \\
+v_p & a=1,\ y=1 \quad (\text{stress hits, line covers it}).
+\end{cases}
+\]
+On a sample of size $N$ with counts $\text{TP}(c)$, $\text{FP}(c)$, $\text{TN}(c)$, $\text{FN}(c)$, the realised expected loss per observation is
+\[
+\widehat{\text{EL}}(c) = v_d \cdot \frac{\text{FN}(c)}{N} + v_p \cdot \frac{\text{FP}(c) + \text{TP}(c)}{N},
+\]
+and the operating cutoff is $c^\star = \arg\min_{c \in [0, 1]} \widehat{\text{EL}}(c)$. Read this way, $v_d$ weights the miss rate and $v_p$ weights the trigger rate; the $v_p \cdot \text{TP}(c)$ term reflects that a correctly anticipated stress event still requires drawing the line and paying its carry, so the line is not free just because it is the right call.
+
+Note that only the ratio $v_d / v_p$ matters for $c^\star$ because scaling both costs by any positive constant multiplies $\widehat{\text{EL}}(c)$ uniformly and leaves the $\arg\min$ unchanged. We therefore set $v_p = 1$ as numeraire and quote $v_d$ as the multiple of the carry that a miss costs, so the calibration reduces to a single judgement. We anchor $v_d$ based on the facts that emergency USD liquidity arranged after a shock typically prices 200 to 400 basis points above the equivalent precautionary carry, and that the shortfall to be covered in a stress month is on the order of 10 to 15 percent of one quarter's remittances. Multiplying gives an effective ratio $v_d / v_p \in [6, 10]$, and we take $v_d / v_p = 7$ as the central estimate.
+
+\section{Feature engineering}\label{sec:features}
+
+The feature set is composed of five blocks: autoregressive history, migration intent from origin geos, migration intent from the U.S.\ geo, U.S.\ migrant labour market, and U.S.\ policy regimes. Most continuous features are transformed to align with year-on-year target dynamics, while policy indicators and country dummies are retained in level form as regime and fixed-effect controls. Lags are anchored to publication-lag floors and theoretical lead times rather than to the peak of a cross-correlation function, because picking lags from CCF peaks would risk overfitting to in-sample noise. Table~\ref{tab:transforms} lists every feature in the 21-feature design matrix with its transformation, lag, and rationale.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\begin{tabular}{p{3.4cm} p{3.6cm} p{0.9cm} p{6.0cm}}
+\toprule
+\textbf{Feature} & \textbf{Transformation} & \textbf{Lag} & \textbf{Why} \\
+\midrule
+\texttt{stress\_rm\{1,3,6,12,24\}} & Rolling mean of \texttt{stress}, 1/3/6/12/24 months & $\ell{=}1$ & Short- to long-horizon stress memory; shift keeps feature at $t$ in past-only window. \\
+\texttt{stress\_since}, \texttt{stress\_ongoing} & Months since last event; length of current run & $\ell{=}1$ & Spell-duration counters carry information beyond rolling means. \\
+\midrule
+\texttt{imm\_general\_l2} & \texttt{pct\_change(12)}, origin general bucket & $\ell{=}2$ & Trends publication-lag floor (3-day delay). \\
+\texttt{imm\_general\_l6} & \texttt{pct\_change(12)}, origin general bucket & $\ell{=}6$ & 6--18 month origin-search lead \citep{bohme2020}. \\
+\texttt{imm\_location\_l2} & \texttt{pct\_change(12)}, origin post-2020 bucket & $\ell{=}2$ & Same publication-lag floor; pre-2020 zeros kept. \\
+\texttt{us\_imm\_general\_l1} & \texttt{pct\_change(12)}, U.S.\ general bucket & $\ell{=}1$ & U.S.\ search proxies diaspora awareness, not migration intent. \\
+\texttt{us\_imm\_location\_l1} & \texttt{pct\_change(12)}, U.S.\ post-2020 bucket & $\ell{=}1$ & Same as above for post-2020 terms. \\
+\midrule
+\texttt{hispanic\_ue\_l2}, \texttt{construction\_ue\_l2}, \texttt{leisure\_ue\_l2} & \texttt{diff(12)} of BLS unemployment (pp) & $\ell{=}2$ & BLS one-month publication lag. \\
+\midrule
+\texttt{title42}, \texttt{chnv}, \texttt{enforcement\_2025} & Indicator $\{0, 1\}$ & $\ell{=}0$ & Effective dates known on announcement. \\
+\midrule
+\texttt{iso\_*} country dummies & One-hot of \texttt{isocode} (drop first) & $\ell{=}0$ & Country fixed effects via tree interactions. \\
+\bottomrule
+\end{tabular}
+\caption{Per-feature transformation and lag for the 21-feature design matrix. CCF diagnostics were used only to confirm the sign and magnitude of each relationship, not to choose lags.}
+\label{tab:transforms}
+\end{table}
+
+
+\section{Model setup}\label{sec:model}
+
+The naive baseline is persistence, $\hat y_t = \mathbf{1}[s_t = 1]$, using the current stress flag as the forecast score for stress incidence in the next $h$ months; it is the harder of the two natural floors to beat because it already encodes the autoregressive information any classifier should add value over. The main model is a regularised random forest:
+\begin{Verbatim}
+RandomForestClassifier(max_depth=4, min_samples_leaf=50,
+                       max_features=0.2, class_weight="balanced",
+                       random_state=42)
+\end{Verbatim}
+conservative enough on roughly 1{,}200 training rows that the trees cannot memorise the panel. The \texttt{class\_weight="balanced"} setting is motivated by the pooled positive rate of 10.3 percent (Figure~\ref{fig:balance}). At this imbalance, an unweighted RF pushes most predicted probabilities into the lower half of $[0, 1]$ and the cost-asymmetric decision rule in Section~\ref{sec:cost} degenerates to ``always trigger''. Inverse-frequency weights ($\approx 4.87\times$ for positives, $\approx 0.56\times$ for negatives) shift the fitted score distribution toward the minority class and improve sensitivity under imbalance; they do not by themselves guarantee calibrated probabilities.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.95\textwidth]{../fig/06_incidence_target_balance.png}
+    \caption{Incidence target balance ($h = 3$). Left: stacked observation counts per country and pooled, $y=1$ in red. Right: positive rate per country, pooled base rate of 10.3\% marked.}
+    \label{fig:balance}
+\end{figure}
+
+Three nested specifications are run so the last addition is the one under test: \emph{H} uses the autoregressive history block and country dummies; \emph{H + Labor + Policy} adds U.S.\ migrant-sector unemployment and policy regime dummies; \emph{H + Labor + Policy + Migration} adds the Google Trends migration intent block. The marginal performance change from the last step is the empirical test of whether origin-side search behaviour adds anything beyond standard macro features.
+
+All models are evaluated as a rolling pseudo-out-of-sample exercise on the four-country monthly panel from January 2006 onward (964 rows after warm-up), using the \texttt{panelsplit} package required for the assignment. Quarterly test windows are used because a single-month window leaves most quarters with zero positives at the ten-percent base rate, and they align with the central bank's quarterly review cadence; hyperparameters are fixed across folds because per-fold tuning at this sample size overfits the CV rather than the data. The CV splitter and the per-ablation prediction call are:
+\pagebreak
+\begin{Verbatim}
+cv = PanelSplit(
+    periods=periods_sub,
+    n_splits=24,
+    gap=HORIZON - 1,      # 2-month buffer; no leakage into target window
+    test_size=3,          # one quarter, 12 rows across 4 countries
+    max_train_size=None,  # expanding training window
+)
+
+preds, _ = cross_val_fit_predict(
+    estimator=make_rf(),
+    X=X_sub[cols],
+    y=y_sub,
+    cv=cv,
+    method="predict_proba",
+    n_jobs=-1,
+)
+\end{Verbatim}
+
+\section{Results}\label{sec:results}
+
+Table~\ref{tab:headline} reports AUC and Average Precision on the stacked test predictions across all twenty-four folds. The test set contains 288 country-month observations with a base rate of 4.9 percent.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{l l r r r}
+\toprule
+\textbf{Model} & \textbf{Ablation} & \textbf{AUC} & \textbf{AP} & \textbf{n features} \\
+\midrule
+Naive (persistence) & --- & 0.705 & 0.262 & 0 \\
+Random Forest & H (history only) & 0.669 & \textbf{0.300} & 10 \\
+Random Forest & H + Labor + Policy & 0.650 & 0.260 & 16 \\
+Random Forest & H + Labor + Policy + Migration & \textbf{0.714} & 0.237 & 21 \\
+\bottomrule
+\end{tabular}
+\caption{Headline grid on the four-country panel. The full RF model slightly outperforms the naive baseline on AUC (0.714 vs 0.705), and the migration block increases AUC by 0.045 over history alone. Test base rate 0.049, $n=288$.}
+\label{tab:headline}
+\end{table}
+
+The full model slightly outperforms the naive baseline on AUC (0.714 vs 0.705), and the migration block increases AUC by 0.045 over the history-only specification. AP is mixed: the history-only RF beats the naive baseline (0.300 vs 0.262), but adding Labor and Policy and then Migration moves AP back down. The two metrics give slightly different readings because they weight the ranking differently. AUC rewards correct ordering across the whole probability range, while AP weights the high-confidence end of the ranking more heavily. The migration block improves global ranking (AUC) without concentrating the largest probabilities as tightly on the rarest events (AP). Given the low event count in the test set, the pooled AUC edge should be interpreted as directional rather than definitive.
+
+Figure~\ref{fig:roc_pr} plots the ROC and precision-recall (PR) curves. The ROC of the full model is generally above the naive baseline across much of the false-positive-rate range, with the gap widest in the low-FPR region that matters for a selective trigger rule. From the PR curves, persistence holds precision well above the 0.049 base rate at low recall and the history-only RF tracks it closely, while the full model with migration gains in the middle of the recall range but loses ground at the high-confidence end. The bunching of all four curves above the dashed base-rate line confirms that any model in the table beats the constant-prediction floor.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.95\textwidth]{../fig/07_model_roc_pr.png}
+    \caption{ROC (left) and precision-recall (right) curves on the four-country panel. The full RF (red) is generally above the naive baseline (grey) on ROC; on PR the picture is more nuanced because AP weights the top of the ranking heavily. Dashed line on PR panel is the test base rate.}
+    \label{fig:roc_pr}
+\end{figure}
+
+Table~\ref{tab:insample} shows that the random forest fits the training data with AUC around 0.81 to 0.91, with generalisation falling to AUC near 0.65 to 0.71 in the rolling folds. A plausible interpretation is regime change. The model learns patterns from a sample dominated by the 2006--2019 era and tests on 2020--2025, where COVID-era stimulus, post-surge unwind, and the Title 42 to CHNV transition may have altered the transmission channels.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{l r r r r}
+\toprule
+\textbf{Ablation} & \textbf{AUC in-sample} & \textbf{AP in-sample} & \textbf{AUC OOS} & \textbf{AP OOS} \\
+\midrule
+H (history only)       & 0.815 & 0.447 & 0.669 & 0.300 \\
+H + Labor + Policy     & 0.879 & 0.537 & 0.650 & 0.260 \\
+H + Labor + Policy + Migration & 0.905 & 0.620 & 0.714 & 0.237 \\
+\bottomrule
+\end{tabular}
+\caption{In-sample versus out-of-sample diagnostic on the four-country panel. The roughly 0.20-AUC gap is consistent with regime change between the training-dominated pre-2020 era and the test-dominated post-2020 era.}
+\label{tab:insample}
+\end{table}
+
+Pooled metrics hide country heterogeneity. Table~\ref{tab:percountry} reports per-country numbers from the full model. Three of the four countries reach AUC at or above 0.96 individually, with El Salvador and Honduras each clearing 0.96 and Nicaragua at 0.961; however, these estimates are based on very few positive events and should be read as high-variance indicators rather than stable country rankings. The outlier is Guatemala, where AUC falls to 0.414. One hypothesis is that part of Guatemala's test-era stress variation reflects domestic shocks that the current US-side feature set does not capture (for example, Hurricane Eta in 2020 and the 2024 election handover).
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{l r r r r r}
+\toprule
+\textbf{Country} & \textbf{n test} & \textbf{n positives} & \textbf{base rate} & \textbf{AUC} & \textbf{AP} \\
+\midrule
+SLV & 72 & 3 & 0.042 & \textbf{0.971} & 0.643 \\
+HND & 72 & 3 & 0.042 & \textbf{0.961} & 0.556 \\
+NIC & 72 & 2 & 0.028 & \textbf{0.961} & 0.393 \\
+GTM & 72 & 6 & 0.083 & 0.414 & 0.085 \\
+\bottomrule
+\end{tabular}
+\caption{Per-country breakdown of the full RF model on the rolling-CV test set. Three of four countries clear AUC 0.96, but positives are sparse and country-level estimates are noisy; Guatemala is the main outlier.}
+\label{tab:percountry}
+\end{table}
+
+\section{Cost-optimal cutoff in practice}\label{sec:cost_practice}
+
+Applying the decision framework of Section~\ref{sec:cost} to the stacked rolling-CV predictions of the full RF model, Figure~\ref{fig:cost} sweeps $\widehat{\text{EL}}(c)$ across the $[0, 1]$ cutoff range and marks three candidates: the cost-optimal $c^\star = 0.661$, the canonical $c = 0.5$, and Youden's J at $c = 0.384$. Table~\ref{tab:decision} shows the operating characteristics at each.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.72\textwidth]{../fig/08_decision_cost_curve.png}
+    \caption{Expected loss as a function of cutoff for the winning RF specification, with $v_p = 1$ and $v_d = 7$. The cost-optimal cutoff sits above the canonical 0.5 because, at the panel's low base rate and with class-balanced training, the asymmetric cost still rewards a selective trigger rule once the model's probabilities have been rescaled.}
+    \label{fig:cost}
+\end{figure}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{l r r r r r r r}
+\toprule
+\textbf{Rule} & \textbf{cutoff} & \textbf{trigger rate} & \textbf{precision} & \textbf{recall} & \textbf{FN} & \textbf{FP} & \textbf{exp. cost} \\
+\midrule
+Optimal $c^\star$ & 0.661 & 0.122 & 0.20 & 0.500 & 7 & 28 & \textbf{0.292} \\
+Default $c=0.5$ & 0.500 & 0.174 & 0.16 & 0.571 & 6 & 42 & 0.319 \\
+Youden's J & 0.384 & 0.260 & 0.12 & 0.643 & 5 & 66 & 0.382 \\
+\bottomrule
+\end{tabular}
+\caption{Decision-cost table for the winning RF specification on the four-country panel at $v_d/v_p = 7$. The cost-optimal rule draws the line in about one month out of eight and reduces expected loss by 8.5 percent below the symmetric default and 23.6 percent below Youden's J.}
+\label{tab:decision}
+\end{table}
+
+The cost-optimal rule draws the precautionary line in roughly twelve percent of country-months (about one month out of eight for any single country), catches fifty percent of stress events when it does, and reduces expected loss by 8.5 percent below the canonical $c = 0.5$ rule and 23.6 percent below Youden's J. The recall jump from the previous five-country specification (24 percent then, 50 percent now) is what the JAM exclusion buys: with the panel narrowed to countries the feature set was designed for, the model's ranking is sharp enough that a selective cutoff catches half the events at a modest false-positive load. The textbook reading still applies: classification metrics that treat false positives and false negatives symmetrically are the wrong objective when the policy problem is asymmetric.
+
+
+\section{Conclusion and limitations}\label{sec:conclusion}
+
+The headline finding is that scope discipline appears to carry more weight than model sophistication in this sample. The four-country panel shows a modest AUC advantage over naive persistence (0.714 vs 0.705), while AP results are mixed across specifications; the Google Trends migration block raises AUC by 0.045 over autoregressive history alone. The cost-asymmetric rule draws the precautionary line in roughly twelve percent of country-months, catches half of stress events, and lowers expected loss 8.5 percent below the symmetric default. The contribution is the discipline around that number. The scope is rule-based, the target is written in the units of the bank's loss function, lags are anchored to publication floors rather than CCF peaks, and the decision rule converts probability into action through the bank's own asymmetric costs.
+
+Several caveats bound the result. The setting is small by ML standards (roughly 1{,}200 country-month observations after warm-up) so the persistence baseline is hard to beat at short horizons. Guatemala underperforms (AUC 0.414), potentially because part of its test-era stress variation is driven by domestic shocks the U.S.-side feature set does not see, and the 2020--2025 test era may itself represent a regime shift away from the 2006--2019 training era, which appears as a 0.20 in-sample-to-OOS AUC gap. The migration block captures prospective migration only because the obvious enforcement-flow alternatives did not survive coverage or performance tests; TRAC ICE Removals would be the cleanest extension. Because positives are sparse, uncertainty bands around pooled and country-level metrics should be reported in future versions (for example via bootstrap confidence intervals). The cost ratio $v_d / v_p = 7$ is a central estimate that would benefit from a sensitivity table at $\{3, 7, 15\}$, and an operational version of the rule would add a budget constraint on triggers per year and re-solve for the cutoff that minimises expected loss subject to it.
+
+\begin{thebibliography}{9}
+
+\bibitem[Böhme, Gröger \& Stöhr(2020)]{bohme2020}
+Böhme, M.~H., Gröger, A., \& Stöhr, T. (2020).
+Searching for a better life: Predicting international migration with online search keywords.
+\emph{Journal of Development Economics}, 142, 102347.
+
+\bibitem[Kleinberg et al.(2015)]{kleinberg2015}
+Kleinberg, J., Ludwig, J., Mullainathan, S., \& Obermeyer, Z. (2015).
+Prediction policy problems.
+\emph{American Economic Review}, 105(5), 491--495.
+
+\bibitem[Mueller \& Rauh(2018)]{muellerrauh2018}
+Mueller, H., \& Rauh, C. (2018).
+Reading between the lines: Prediction of political violence using newspaper text.
+\emph{American Political Science Review}, 112(2), 358--375.
+
+\bibitem[World Bank(2024)]{wb_bilateral}
+World Bank (2024).
+\emph{Bilateral Remittance Matrix}. KNOMAD Migration and Development Brief 40. Methodology in Ratha, D., \& Shaw, W. (2007), \emph{South-South Migration and Remittances}, World Bank Working Paper~102.
+
+\bibitem[IOM(2024)]{iom_haiti}
+International Organization for Migration (2024).
+\emph{Haiti: Profile of Haitian Migrants and Diaspora}. IOM Country Profile.
+
+\bibitem[MPI(2025)]{mpi_trump2}
+Migration Policy Institute (2025).
+\emph{A New Era of Immigration Enforcement Unfolds in the U.S. Interior and at the Border under Trump 2.0}.
+Migration Information Source. Available at \url{https://www.migrationpolicy.org/news/new-era-enforcement-trump-2}.
+
+\bibitem[DHS(2025)]{dhs_chnv2025}
+U.S. Department of Homeland Security (2025).
+\emph{DHS Issues Notices of Termination for the CHNV Parole Program}.
+Press release, June 12, 2025. Available at \url{https://www.dhs.gov/news/2025/06/12/dhs-issues-notices-termination-chnv-parole-program-encourages-parolees-self-deport}.
+
+\bibitem[IMF(2016)]{imf_ara}
+International Monetary Fund (2016).
+\emph{Assessing Reserve Adequacy --- Specific Proposals}. IMF Policy Paper.
+
+\bibitem[IMF(2020)]{imf_sll}
+International Monetary Fund (2020).
+\emph{The Short-Term Liquidity Line (SLL)}. IMF Factsheet. Available at \url{https://www.imf.org/en/About/Factsheets/Sheets/2020/04/17/Short-Term-Liquidity-Line}.
+
+\end{thebibliography}
+
+\end{document}
