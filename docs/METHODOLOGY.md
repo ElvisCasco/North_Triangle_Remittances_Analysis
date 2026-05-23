@@ -83,9 +83,8 @@ Earlier iteration used a 3-month rolling-sum YoY (`g_q3`) to smooth payment-batc
 
 ### 3.3 Why τ = −5%
 
-1. **Operationally anchored** to BCH's internal FX-intervention review trigger.
-2. **Healthy base rate** under the nominal spec (~4–10% per country, ~7% pooled at the monthly level, ~12% on the h=3 incidence target). Rare enough that AUC/AP carry information, common enough to learn from.
-3. **Decision-relevant magnitude**: −5% nominal YoY on a quarterly aggregate ≈ ~$200M USD shortfall per quarter for HND, ~$300M for SLV — magnitudes that materially move FX reserves.
+1. **Healthy base rate** under the nominal spec (~4–10% per country, ~7% pooled at the monthly level, ~12% on the h=3 incidence target). Rare enough that AUC/AP carry information, common enough to learn from.
+2. **Decision-relevant magnitude**: −5% nominal YoY on a quarterly aggregate ≈ ~$200M USD shortfall per quarter for HND, ~$300M for SLV — magnitudes that materially move FX reserves.
 
 **Alternatives rejected**:
 - *τ = 0%*: any real contraction including post-surge normalization. Base rate balloons to 30–50%; model becomes a 50/50 classifier with no decision attached.
